@@ -1,0 +1,308 @@
+[0.000000] (-) TimerEvent: {}
+[0.000854] (arm_control_core) JobQueued: {'identifier': 'arm_control_core', 'dependencies': OrderedDict()}
+[0.001001] (arm_control_core) JobStarted: {'identifier': 'arm_control_core'}
+[0.009633] (arm_control_core) JobProgress: {'identifier': 'arm_control_core', 'progress': 'cmake'}
+[0.010843] (arm_control_core) Command: {'cmd': ['/usr/bin/cmake', '/home/fh1997/robot_ws/src/arm_control_core', '-DCMAKE_INSTALL_PREFIX=/home/fh1997/robot_ws/install/arm_control_core'], 'cwd': '/home/fh1997/robot_ws/build/arm_control_core', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fh1997'), ('GIT_ASKPASS', '/home/fh1997/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/fh1997'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/fh1997/robot_ws'), ('TERM_PROGRAM_VERSION', '1.117.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-652a98ee-a7aa-47bc-a7f2-1639c4bfa3b0.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/fh1997/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/fh1997/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'fh1997'), ('NAME', 'UAVStation'), ('WSL_INTEROP', '/run/WSL/364_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/fh1997/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/fh1997/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/fh1997/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/bin/remote-cli:/opt/ros/humble/bin:/home/fh1997/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/Program Files/IDE/Microsoft VS Code:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0:/mnt/c/WINDOWS/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/dotnet:/mnt/d/Program Files/Git/cmd:/mnt/d/Program Files/ScienceNet/Xshell8:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/d/Program Files/MATLAB/R2025a/runtime/win64:/mnt/d/Program Files/MATLAB/R2025a/bin:/mnt/d/Program Files/cursor/resources/app/bin:/mnt/d/Program Files/mingw64/bin:/mnt/c/Users/冯航/.cargo/bin:/mnt/d/Program Files/SoftWare/Python/Scripts:/mnt/d/Program Files/SoftWare/Python:/mnt/c/Users/冯航/AppData/Local/Microsoft/WindowsApps:/mnt/d/Program Files/IDE/Microsoft VS Code/bin:/mnt/d/AI Program/Ollama:/mnt/d/Program Files/cursor/resources/app/bin:/mnt/d/Program Files/mingw64/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-786bb6a62a.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/fh1997/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/fh1997/robot_ws/build/arm_control_core'), ('CONDA_EXE', '/home/fh1997/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100017] (-) TimerEvent: {}
+[0.200376] (-) TimerEvent: {}
+[0.300869] (-) TimerEvent: {}
+[0.401214] (-) TimerEvent: {}
+[0.501552] (-) TimerEvent: {}
+[0.601887] (-) TimerEvent: {}
+[0.645133] (arm_control_core) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.702042] (-) TimerEvent: {}
+[0.802527] (-) TimerEvent: {}
+[0.902889] (-) TimerEvent: {}
+[1.003227] (-) TimerEvent: {}
+[1.103606] (-) TimerEvent: {}
+[1.203955] (-) TimerEvent: {}
+[1.304284] (-) TimerEvent: {}
+[1.404753] (-) TimerEvent: {}
+[1.505114] (-) TimerEvent: {}
+[1.605444] (-) TimerEvent: {}
+[1.705922] (-) TimerEvent: {}
+[1.806264] (-) TimerEvent: {}
+[1.906652] (-) TimerEvent: {}
+[1.915085] (arm_control_core) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.006773] (-) TimerEvent: {}
+[2.107104] (-) TimerEvent: {}
+[2.207447] (-) TimerEvent: {}
+[2.307817] (-) TimerEvent: {}
+[2.408274] (-) TimerEvent: {}
+[2.508593] (-) TimerEvent: {}
+[2.608925] (-) TimerEvent: {}
+[2.709259] (-) TimerEvent: {}
+[2.809643] (-) TimerEvent: {}
+[2.910095] (-) TimerEvent: {}
+[2.969013] (arm_control_core) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.010159] (-) TimerEvent: {}
+[3.110484] (-) TimerEvent: {}
+[3.210828] (-) TimerEvent: {}
+[3.311167] (-) TimerEvent: {}
+[3.325290] (arm_control_core) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.330905] (arm_control_core) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.331336] (arm_control_core) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.331920] (arm_control_core) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.336421] (arm_control_core) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.411312] (-) TimerEvent: {}
+[3.511720] (-) TimerEvent: {}
+[3.597255] (arm_control_core) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.602926] (arm_control_core) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.603158] (arm_control_core) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.603466] (arm_control_core) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.613719] (-) TimerEvent: {}
+[3.617950] (arm_control_core) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.713823] (-) TimerEvent: {}
+[3.740239] (arm_control_core) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.814103] (-) TimerEvent: {}
+[3.829010] (arm_control_core) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.914213] (-) TimerEvent: {}
+[4.014550] (-) TimerEvent: {}
+[4.114907] (-) TimerEvent: {}
+[4.215838] (-) TimerEvent: {}
+[4.316228] (-) TimerEvent: {}
+[4.417102] (-) TimerEvent: {}
+[4.454847] (arm_control_core) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.461114] (arm_control_core) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.469711] (arm_control_core) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.488905] (arm_control_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.511521] (arm_control_core) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.517208] (-) TimerEvent: {}
+[4.565154] (arm_control_core) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[4.569080] (arm_control_core) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[4.617341] (-) TimerEvent: {}
+[4.717659] (-) TimerEvent: {}
+[4.818025] (-) TimerEvent: {}
+[4.918488] (-) TimerEvent: {}
+[5.018843] (-) TimerEvent: {}
+[5.119211] (-) TimerEvent: {}
+[5.219649] (-) TimerEvent: {}
+[5.320285] (-) TimerEvent: {}
+[5.420610] (-) TimerEvent: {}
+[5.520933] (-) TimerEvent: {}
+[5.621253] (-) TimerEvent: {}
+[5.721635] (-) TimerEvent: {}
+[5.822078] (-) TimerEvent: {}
+[5.922372] (-) TimerEvent: {}
+[6.022646] (-) TimerEvent: {}
+[6.122973] (-) TimerEvent: {}
+[6.223302] (-) TimerEvent: {}
+[6.323673] (-) TimerEvent: {}
+[6.423992] (-) TimerEvent: {}
+[6.524304] (-) TimerEvent: {}
+[6.624686] (-) TimerEvent: {}
+[6.725148] (-) TimerEvent: {}
+[6.825522] (-) TimerEvent: {}
+[6.925894] (-) TimerEvent: {}
+[7.026243] (-) TimerEvent: {}
+[7.126584] (-) TimerEvent: {}
+[7.226978] (-) TimerEvent: {}
+[7.327295] (-) TimerEvent: {}
+[7.427630] (-) TimerEvent: {}
+[7.527937] (-) TimerEvent: {}
+[7.628251] (-) TimerEvent: {}
+[7.728558] (-) TimerEvent: {}
+[7.829008] (-) TimerEvent: {}
+[7.929501] (-) TimerEvent: {}
+[8.029944] (-) TimerEvent: {}
+[8.130266] (-) TimerEvent: {}
+[8.231044] (-) TimerEvent: {}
+[8.331504] (-) TimerEvent: {}
+[8.432422] (-) TimerEvent: {}
+[8.518322] (arm_control_core) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[8.532534] (-) TimerEvent: {}
+[8.633115] (-) TimerEvent: {}
+[8.733467] (-) TimerEvent: {}
+[8.833781] (-) TimerEvent: {}
+[8.934097] (-) TimerEvent: {}
+[9.034466] (-) TimerEvent: {}
+[9.134954] (-) TimerEvent: {}
+[9.235264] (-) TimerEvent: {}
+[9.335594] (-) TimerEvent: {}
+[9.435906] (-) TimerEvent: {}
+[9.536243] (-) TimerEvent: {}
+[9.636553] (-) TimerEvent: {}
+[9.736881] (-) TimerEvent: {}
+[9.837319] (-) TimerEvent: {}
+[9.937649] (-) TimerEvent: {}
+[10.037961] (-) TimerEvent: {}
+[10.138232] (-) TimerEvent: {}
+[10.241906] (-) TimerEvent: {}
+[10.346269] (-) TimerEvent: {}
+[10.450672] (-) TimerEvent: {}
+[10.555020] (-) TimerEvent: {}
+[10.659365] (-) TimerEvent: {}
+[10.763706] (-) TimerEvent: {}
+[10.868049] (-) TimerEvent: {}
+[10.971819] (-) TimerEvent: {}
+[11.075563] (-) TimerEvent: {}
+[11.179887] (-) TimerEvent: {}
+[11.283903] (-) TimerEvent: {}
+[11.385758] (-) TimerEvent: {}
+[11.489849] (-) TimerEvent: {}
+[11.593864] (-) TimerEvent: {}
+[11.694274] (-) TimerEvent: {}
+[11.796833] (-) TimerEvent: {}
+[11.900846] (-) TimerEvent: {}
+[12.001623] (-) TimerEvent: {}
+[12.105627] (-) TimerEvent: {}
+[12.209519] (-) TimerEvent: {}
+[12.313252] (-) TimerEvent: {}
+[12.414758] (-) TimerEvent: {}
+[12.516022] (-) TimerEvent: {}
+[12.617633] (-) TimerEvent: {}
+[12.719104] (-) TimerEvent: {}
+[12.819697] (-) TimerEvent: {}
+[12.921706] (-) TimerEvent: {}
+[13.022223] (-) TimerEvent: {}
+[13.124415] (-) TimerEvent: {}
+[13.226385] (-) TimerEvent: {}
+[13.328376] (-) TimerEvent: {}
+[13.427231] (arm_control_core) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[13.428504] (-) TimerEvent: {}
+[13.530449] (-) TimerEvent: {}
+[13.632455] (-) TimerEvent: {}
+[13.733046] (-) TimerEvent: {}
+[13.834804] (-) TimerEvent: {}
+[13.936729] (-) TimerEvent: {}
+[14.038688] (-) TimerEvent: {}
+[14.139226] (-) TimerEvent: {}
+[14.240996] (-) TimerEvent: {}
+[14.342849] (-) TimerEvent: {}
+[14.444567] (-) TimerEvent: {}
+[14.546302] (-) TimerEvent: {}
+[14.648061] (-) TimerEvent: {}
+[14.748932] (-) TimerEvent: {}
+[14.850967] (-) TimerEvent: {}
+[14.952603] (-) TimerEvent: {}
+[15.054366] (-) TimerEvent: {}
+[15.155153] (-) TimerEvent: {}
+[15.256382] (-) TimerEvent: {}
+[15.357869] (-) TimerEvent: {}
+[15.459660] (-) TimerEvent: {}
+[15.561301] (-) TimerEvent: {}
+[15.663030] (-) TimerEvent: {}
+[15.764242] (-) TimerEvent: {}
+[15.865792] (-) TimerEvent: {}
+[15.967391] (-) TimerEvent: {}
+[16.068995] (-) TimerEvent: {}
+[16.169751] (-) TimerEvent: {}
+[16.271098] (-) TimerEvent: {}
+[16.372500] (-) TimerEvent: {}
+[16.474024] (-) TimerEvent: {}
+[16.575515] (-) TimerEvent: {}
+[16.677022] (-) TimerEvent: {}
+[16.778069] (-) TimerEvent: {}
+[16.879656] (-) TimerEvent: {}
+[16.981199] (-) TimerEvent: {}
+[17.082714] (-) TimerEvent: {}
+[17.183700] (-) TimerEvent: {}
+[17.284935] (-) TimerEvent: {}
+[17.386188] (-) TimerEvent: {}
+[17.487512] (-) TimerEvent: {}
+[17.589505] (-) TimerEvent: {}
+[17.689908] (-) TimerEvent: {}
+[17.791311] (-) TimerEvent: {}
+[17.892642] (-) TimerEvent: {}
+[17.993973] (-) TimerEvent: {}
+[18.098049] (-) TimerEvent: {}
+[18.198684] (-) TimerEvent: {}
+[18.300111] (-) TimerEvent: {}
+[18.400687] (-) TimerEvent: {}
+[18.501331] (-) TimerEvent: {}
+[18.601814] (-) TimerEvent: {}
+[18.702182] (-) TimerEvent: {}
+[18.802708] (-) TimerEvent: {}
+[18.903568] (-) TimerEvent: {}
+[19.004232] (-) TimerEvent: {}
+[19.104831] (-) TimerEvent: {}
+[19.205338] (-) TimerEvent: {}
+[19.305741] (-) TimerEvent: {}
+[19.406146] (-) TimerEvent: {}
+[19.506595] (-) TimerEvent: {}
+[19.607624] (-) TimerEvent: {}
+[19.707977] (-) TimerEvent: {}
+[19.809327] (-) TimerEvent: {}
+[19.909808] (-) TimerEvent: {}
+[20.010720] (-) TimerEvent: {}
+[20.111145] (-) TimerEvent: {}
+[20.212107] (-) TimerEvent: {}
+[20.312422] (-) TimerEvent: {}
+[20.413460] (-) TimerEvent: {}
+[20.513846] (-) TimerEvent: {}
+[20.614224] (-) TimerEvent: {}
+[20.714624] (-) TimerEvent: {}
+[20.815028] (-) TimerEvent: {}
+[20.915425] (-) TimerEvent: {}
+[21.015929] (-) TimerEvent: {}
+[21.116407] (-) TimerEvent: {}
+[21.216755] (-) TimerEvent: {}
+[21.317218] (-) TimerEvent: {}
+[21.417644] (-) TimerEvent: {}
+[21.518116] (-) TimerEvent: {}
+[21.618505] (-) TimerEvent: {}
+[21.703936] (arm_control_core) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[21.718618] (-) TimerEvent: {}
+[21.724949] (arm_control_core) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[21.818794] (-) TimerEvent: {}
+[21.919220] (-) TimerEvent: {}
+[22.019518] (-) TimerEvent: {}
+[22.096363] (arm_control_core) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[22.096953] (arm_control_core) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[22.119627] (-) TimerEvent: {}
+[22.219914] (-) TimerEvent: {}
+[22.320310] (-) TimerEvent: {}
+[22.399283] (arm_control_core) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[22.400225] (arm_control_core) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[22.420419] (-) TimerEvent: {}
+[22.458311] (arm_control_core) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[22.520526] (-) TimerEvent: {}
+[22.528446] (arm_control_core) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[22.528801] (arm_control_core) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[22.528872] (arm_control_core) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[22.529814] (arm_control_core) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[22.531541] (arm_control_core) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[22.531715] (arm_control_core) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[22.532430] (arm_control_core) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[22.536026] (arm_control_core) StdoutLine: {'line': b'-- Configuring done\n'}
+[22.546292] (arm_control_core) StdoutLine: {'line': b'-- Generating done\n'}
+[22.550736] (arm_control_core) StdoutLine: {'line': b'-- Build files have been written to: /home/fh1997/robot_ws/build/arm_control_core\n'}
+[22.557685] (arm_control_core) CommandEnded: {'returncode': 0}
+[22.559404] (arm_control_core) JobProgress: {'identifier': 'arm_control_core', 'progress': 'build'}
+[22.559672] (arm_control_core) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fh1997/robot_ws/build/arm_control_core', '--', '-j16', '-l16'], 'cwd': '/home/fh1997/robot_ws/build/arm_control_core', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fh1997'), ('GIT_ASKPASS', '/home/fh1997/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/fh1997'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/fh1997/robot_ws'), ('TERM_PROGRAM_VERSION', '1.117.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-652a98ee-a7aa-47bc-a7f2-1639c4bfa3b0.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/fh1997/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/fh1997/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/node'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'fh1997'), ('NAME', 'UAVStation'), ('WSL_INTEROP', '/run/WSL/364_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/fh1997/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/fh1997/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/fh1997/.vscode-server/bin/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/bin/remote-cli:/opt/ros/humble/bin:/home/fh1997/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/Program Files/IDE/Microsoft VS Code:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0:/mnt/c/WINDOWS/System32/OpenSSH:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/dotnet:/mnt/d/Program Files/Git/cmd:/mnt/d/Program Files/ScienceNet/Xshell8:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/d/Program Files/MATLAB/R2025a/runtime/win64:/mnt/d/Program Files/MATLAB/R2025a/bin:/mnt/d/Program Files/cursor/resources/app/bin:/mnt/d/Program Files/mingw64/bin:/mnt/c/Users/冯航/.cargo/bin:/mnt/d/Program Files/SoftWare/Python/Scripts:/mnt/d/Program Files/SoftWare/Python:/mnt/c/Users/冯航/AppData/Local/Microsoft/WindowsApps:/mnt/d/Program Files/IDE/Microsoft VS Code/bin:/mnt/d/AI Program/Ollama:/mnt/d/Program Files/cursor/resources/app/bin:/mnt/d/Program Files/mingw64/bin:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-786bb6a62a.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/fh1997/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/fh1997/robot_ws/build/arm_control_core'), ('CONDA_EXE', '/home/fh1997/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up:VSCODE_SERVER_TAR/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[22.590752] (arm_control_core) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/motion_controller_node.dir/src/motion_controller_node.cpp.o\x1b[0m\n'}
+[22.620632] (-) TimerEvent: {}
+[22.720946] (-) TimerEvent: {}
+[22.821335] (-) TimerEvent: {}
+[22.921702] (-) TimerEvent: {}
+[23.022006] (-) TimerEvent: {}
+[23.122345] (-) TimerEvent: {}
+[23.222713] (-) TimerEvent: {}
+[23.323093] (-) TimerEvent: {}
+[23.423475] (-) TimerEvent: {}
+[23.523816] (-) TimerEvent: {}
+[23.624145] (-) TimerEvent: {}
+[23.724459] (-) TimerEvent: {}
+[23.824835] (-) TimerEvent: {}
+[23.925229] (-) TimerEvent: {}
+[24.025568] (-) TimerEvent: {}
+[24.125898] (-) TimerEvent: {}
+[24.226210] (-) TimerEvent: {}
+[24.326551] (-) TimerEvent: {}
+[24.426907] (-) TimerEvent: {}
+[24.527241] (-) TimerEvent: {}
+[24.593152] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/motion_controller_node.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid MotionControllerNode::controlLoop()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[24.593384] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/motion_controller_node.cpp:33:13:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcurrent_position\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kcurrent_position_\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[24.593467] (arm_control_core) StderrLine: {'line': b'   33 |             \x1b[01;31m\x1b[Kcurrent_position\x1b[m\x1b[K += velocity_ * dt_; // Update position based on velocity\n'}
+[24.593505] (arm_control_core) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[24.593541] (arm_control_core) StderrLine: {'line': b'      |             \x1b[32m\x1b[Kcurrent_position_\x1b[m\x1b[K\n'}
+[24.627384] (-) TimerEvent: {}
+[24.727834] (-) TimerEvent: {}
+[24.828178] (-) TimerEvent: {}
+[24.928525] (-) TimerEvent: {}
+[24.991186] (arm_control_core) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/motion_controller_node.dir/build.make:76: CMakeFiles/motion_controller_node.dir/src/motion_controller_node.cpp.o] Error 1\n'}
+[24.991367] (arm_control_core) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/motion_controller_node.dir/all] Error 2\n'}
+[24.991596] (arm_control_core) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[24.993421] (arm_control_core) CommandEnded: {'returncode': 2}
+[25.010367] (arm_control_core) JobEnded: {'identifier': 'arm_control_core', 'rc': 2}
+[25.021194] (-) EventReactorShutdown: {}

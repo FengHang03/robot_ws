@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target motion_controller_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/motion_controller_node.dir/src/motion_controller_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable motion_controller_node[0m
+[100%] Built target motion_controller_node
+-- Install configuration: ""
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/package_run_dependencies/arm_control_core
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/parent_prefix_path/arm_control_core
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.sh
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.dsv
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/path.sh
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/path.dsv
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.bash
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.sh
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.zsh
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.dsv
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.dsv
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/packages/arm_control_core
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig.cmake
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig-version.cmake
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.xml
+-- Installing: /home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/motion_controller_node
+-- Set runtime path of "/home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/motion_controller_node" to ""
