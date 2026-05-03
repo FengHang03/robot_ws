@@ -1,3 +1,5 @@
+/home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/motion_controller_node
+/home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/puma560_demo
 /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/package_run_dependencies/arm_control_core
 /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/parent_prefix_path/arm_control_core
 /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.sh
@@ -13,4 +15,3 @@
 /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig.cmake
 /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig-version.cmake
 /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.xml
-/home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/motion_controller_node

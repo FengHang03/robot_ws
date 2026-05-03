@@ -210,6 +210,19 @@ motion_controller_node/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/motion_controller_node.dir/build.make CMakeFiles/motion_controller_node.dir/build
 .PHONY : motion_controller_node/fast
 
+#=============================================================================
+# Target rules for targets named puma560_demo
+
+# Build rule for target.
+puma560_demo: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 puma560_demo
+.PHONY : puma560_demo
+
+# fast build rule for target.
+puma560_demo/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/build
+.PHONY : puma560_demo/fast
+
 src/motion_controller_node.o: src/motion_controller_node.cpp.o
 .PHONY : src/motion_controller_node.o
 
@@ -234,6 +247,78 @@ src/motion_controller_node.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/motion_controller_node.dir/build.make CMakeFiles/motion_controller_node.dir/src/motion_controller_node.cpp.s
 .PHONY : src/motion_controller_node.cpp.s
 
+src/robot_model/dh_transform.o: src/robot_model/dh_transform.cpp.o
+.PHONY : src/robot_model/dh_transform.o
+
+# target to build an object file
+src/robot_model/dh_transform.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/dh_transform.cpp.o
+.PHONY : src/robot_model/dh_transform.cpp.o
+
+src/robot_model/dh_transform.i: src/robot_model/dh_transform.cpp.i
+.PHONY : src/robot_model/dh_transform.i
+
+# target to preprocess a source file
+src/robot_model/dh_transform.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/dh_transform.cpp.i
+.PHONY : src/robot_model/dh_transform.cpp.i
+
+src/robot_model/dh_transform.s: src/robot_model/dh_transform.cpp.s
+.PHONY : src/robot_model/dh_transform.s
+
+# target to generate assembly for a file
+src/robot_model/dh_transform.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/dh_transform.cpp.s
+.PHONY : src/robot_model/dh_transform.cpp.s
+
+src/robot_model/puma560_demo.o: src/robot_model/puma560_demo.cpp.o
+.PHONY : src/robot_model/puma560_demo.o
+
+# target to build an object file
+src/robot_model/puma560_demo.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o
+.PHONY : src/robot_model/puma560_demo.cpp.o
+
+src/robot_model/puma560_demo.i: src/robot_model/puma560_demo.cpp.i
+.PHONY : src/robot_model/puma560_demo.i
+
+# target to preprocess a source file
+src/robot_model/puma560_demo.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.i
+.PHONY : src/robot_model/puma560_demo.cpp.i
+
+src/robot_model/puma560_demo.s: src/robot_model/puma560_demo.cpp.s
+.PHONY : src/robot_model/puma560_demo.s
+
+# target to generate assembly for a file
+src/robot_model/puma560_demo.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.s
+.PHONY : src/robot_model/puma560_demo.cpp.s
+
+src/robot_model/robot_model.o: src/robot_model/robot_model.cpp.o
+.PHONY : src/robot_model/robot_model.o
+
+# target to build an object file
+src/robot_model/robot_model.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/robot_model.cpp.o
+.PHONY : src/robot_model/robot_model.cpp.o
+
+src/robot_model/robot_model.i: src/robot_model/robot_model.cpp.i
+.PHONY : src/robot_model/robot_model.i
+
+# target to preprocess a source file
+src/robot_model/robot_model.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/robot_model.cpp.i
+.PHONY : src/robot_model/robot_model.cpp.i
+
+src/robot_model/robot_model.s: src/robot_model/robot_model.cpp.s
+.PHONY : src/robot_model/robot_model.s
+
+# target to generate assembly for a file
+src/robot_model/robot_model.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/robot_model.cpp.s
+.PHONY : src/robot_model/robot_model.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -250,9 +335,19 @@ help:
 	@echo "... arm_control_core_uninstall"
 	@echo "... uninstall"
 	@echo "... motion_controller_node"
+	@echo "... puma560_demo"
 	@echo "... src/motion_controller_node.o"
 	@echo "... src/motion_controller_node.i"
 	@echo "... src/motion_controller_node.s"
+	@echo "... src/robot_model/dh_transform.o"
+	@echo "... src/robot_model/dh_transform.i"
+	@echo "... src/robot_model/dh_transform.s"
+	@echo "... src/robot_model/puma560_demo.o"
+	@echo "... src/robot_model/puma560_demo.i"
+	@echo "... src/robot_model/puma560_demo.s"
+	@echo "... src/robot_model/robot_model.o"
+	@echo "... src/robot_model/robot_model.i"
+	@echo "... src/robot_model/robot_model.s"
 .PHONY : help
 
 

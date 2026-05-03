@@ -1,0 +1,5 @@
+[35m[1mConsolidate compiler generated dependencies of target puma560_demo[0m
+[ 33%] Built target motion_controller_node
+[ 66%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/robot_model.cpp.o[0m
+[ 83%] [32m[1mLinking CXX executable puma560_demo[0m

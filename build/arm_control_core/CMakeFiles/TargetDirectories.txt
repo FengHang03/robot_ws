@@ -1,6 +1,7 @@
 /home/fh1997/robot_ws/build/arm_control_core/CMakeFiles/uninstall.dir
 /home/fh1997/robot_ws/build/arm_control_core/CMakeFiles/arm_control_core_uninstall.dir
 /home/fh1997/robot_ws/build/arm_control_core/CMakeFiles/motion_controller_node.dir
+/home/fh1997/robot_ws/build/arm_control_core/CMakeFiles/puma560_demo.dir
 /home/fh1997/robot_ws/build/arm_control_core/CMakeFiles/test.dir
 /home/fh1997/robot_ws/build/arm_control_core/CMakeFiles/edit_cache.dir
 /home/fh1997/robot_ws/build/arm_control_core/CMakeFiles/rebuild_cache.dir

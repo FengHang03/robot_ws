@@ -1,8 +1,0 @@
-[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/motion_controller_node.cpp:[m[K In member function ‘[01m[Kvoid MotionControllerNode::controlLoop()[m[K’:
-[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/motion_controller_node.cpp:33:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_position[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_position_[m[K’?
-   33 |             [01;31m[Kcurrent_position[m[K += velocity_ * dt_; // Update position based on velocity
-      |             [01;31m[K^~~~~~~~~~~~~~~~[m[K
-      |             [32m[Kcurrent_position_[m[K
-gmake[2]: *** [CMakeFiles/motion_controller_node.dir/build.make:76: CMakeFiles/motion_controller_node.dir/src/motion_controller_node.cpp.o] Error 1
-gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/motion_controller_node.dir/all] Error 2
-gmake: *** [Makefile:146: all] Error 2

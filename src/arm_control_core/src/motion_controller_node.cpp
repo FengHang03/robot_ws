@@ -17,7 +17,7 @@ class MotionControllerNode : public rclcpp::Node
 
             velocity_ = 0.0;
 
-            kp_ = 10.0; // Proportional gain
+            kp_ = 50.0; // Proportional gain
             dt_ = 0.1; // Time step for control loop
 
             RCLCPP_INFO(this->get_logger(), "Motion Controller Node has been started.");
@@ -27,6 +27,9 @@ class MotionControllerNode : public rclcpp::Node
         void controlLoop()
         {
             double error = target_position_ - current_position_;
+            
+            double noise = ((rand() % 100) / 1000.0) - 0.05;
+            double measured_position = current_position_;
 
             velocity_ = kp_ * error; // Proportional control
 
@@ -38,8 +41,10 @@ class MotionControllerNode : public rclcpp::Node
 
             current_position_ += velocity_ * dt_; // Update position based on velocity
 
-            RCLCPP_INFO(this->get_logger(), "Current Position: %.2f | Target Position: %.2f | error: %.2ff | Velocity: %.2f", 
-                        current_position_, target_position_, error, velocity_);
+            measured_position = current_position_ + noise;
+
+            RCLCPP_INFO(this->get_logger(), "Measured Position: %.2f | Target Position: %.2f | error: %.2ff | Velocity: %.2f", 
+                        measured_position, target_position_, error, velocity_);
         }
 
     rclcpp::TimerBase::SharedPtr timer_;
