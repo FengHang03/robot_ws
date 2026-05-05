@@ -39,7 +39,12 @@ public:
     Eigen::Matrix3d endEffectorRotation(
         const std::vector<double>& q) const;
 
+    std::vector<Eigen::Matrix4d> computeTransformChain(
+    const std::vector<double>& q) const;
+
+    Eigen::MatrixXd geometricJacobian(
+    const std::vector<double>& q) const;
+
 private:
     std::vector<DHParam> joints_;
-    
 };

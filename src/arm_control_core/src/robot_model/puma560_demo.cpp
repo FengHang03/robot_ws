@@ -161,6 +161,40 @@ void printPose(const Eigen::Matrix4d& T)
     std::cout << "det(R): " << R.determinant() << "\n\n";
 }
 
+void checkPositionJacobianFiniteDifference (const RobotModel& robot, const std::vector<double>& q) {
+    const double eps = 1e-6;
+
+    const Eigen::Vector3d p0 = 
+        robot.endEffectorPosition(q);
+
+    const Eigen::MatrixXd J = 
+        robot.geometricJacobian(q);
+
+    std::cout <<  "Finite difference check for position Jacobian:\n";
+
+    for (std::size_t i = 0; i < q.size(); ++i) {
+        std::vector<double> q_pertured = q;
+        q_pertured[i] += eps;
+
+        const Eigen::Vector3d p1 = 
+            robot.endEffectorPosition(q_pertured);
+
+        const Eigen::Vector3d numeric_col = 
+            (p1 - p0) / eps;
+
+        const Eigen::Vector3d analytic_col = 
+            J.block<3, 1>(0, i);
+
+        std::cout << "Joint " << i + 1 << "\n";
+        std::cout << "numeric : "
+                  << numeric_col.transpose() << "\n";
+        std::cout << "analytic: "
+                  << analytic_col.transpose() << "\n";
+        std::cout << "error   : "
+                  << (numeric_col - analytic_col).norm() << "\n\n";
+    }
+}
+
 int main()
 {
     RobotModel puma = createPuma560();
@@ -171,49 +205,65 @@ int main()
     //
     // Since theta_offset already contains your convention offsets,
     // q = all zeros gives the nominal configuration defined by offsets.
-    const size_t N = 100000;
+    // const size_t N = 100000;
     JointSampler sampler;
 
-    std::ofstream csv_file("puma560_samples.csv");
-    if (!csv_file.is_open())
-    {
-        std::cerr << "CSV文件创建失败！" << std::endl;
-        return 1;
-    }
+    // std::ofstream csv_file("puma560_samples.csv");
+    // if (!csv_file.is_open())
+    // {
+    //     std::cerr << "CSV文件创建失败！" << std::endl;
+    //     return 1;
+    // }
 
-    csv_file << std::fixed << std::setprecision(10);
+    // csv_file << std::fixed << std::setprecision(10);
 
-    csv_file << "theta1,theta2,theta3,theta4,theta5,theta6,x,y,z\n";
+    // csv_file << "theta1,theta2,theta3,theta4,theta5,theta6,x,y,z\n";
 
 
-    for (std::size_t sample_idx = 0; sample_idx < N; ++sample_idx)
+    // for (std::size_t sample_idx = 0; sample_idx < N; ++sample_idx)
     {
         try
         {
             auto q = sampler.sample();
             std::vector<double> q_vector(q.begin(), q.end());
 
-            Eigen::Matrix4d T06 = puma.forwardKinematics(q_vector);
+            // Eigen::Matrix4d T06 = puma.forwardKinematics(q_vector);
 
-            Eigen::Vector3d p = T06.block<3, 1>(0, 3);
+            // Eigen::Vector3d p = T06.block<3, 1>(0, 3);
 
-             for (double angle : q)
+            auto chain = puma.computeTransformChain(q_vector);
+
+            std::cout << "Transform chain size: "
+                    << chain.size() << "\n\n";
+
+
+            checkPositionJacobianFiniteDifference(puma, q_vector);
+
+            for (std::size_t i = 0; i < chain.size(); ++i)
             {
-                csv_file << angle << ",";
+                Eigen::Vector3d p = chain[i].block<3, 1>(0, 3);
+
+                std::cout << "Frame " << i << " origin [m]: "
+                        << p.transpose() << "\n";
             }
 
-            csv_file    << p.x() << ","
-                        << p.y() << ","
-                        << p.z() << "\n";
+            // for (double angle : q)
+            // {
+            //     csv_file << angle << ",";
+            // }
+
+            // csv_file    << p.x() << ","
+            //             << p.y() << ","
+            //             << p.z() << "\n";
         }
         catch (const std::exception& e)
         {
             std::cerr << "Error: " << e.what() << std::endl;
-            csv_file.close();
+            // csv_file.close();
             return 1;
         }
     }
-    csv_file.close();
+    // csv_file.close();
     std::cout << "Random Sample Saved to puma560_samples.csv" << std::endl;
 
     return 0;
