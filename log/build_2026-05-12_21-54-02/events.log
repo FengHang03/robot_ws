@@ -1,0 +1,102 @@
+[0.000000] (-) TimerEvent: {}
+[0.000828] (arm_control_core) JobQueued: {'identifier': 'arm_control_core', 'dependencies': OrderedDict()}
+[0.001089] (arm_control_core) JobStarted: {'identifier': 'arm_control_core'}
+[0.020101] (arm_control_core) JobProgress: {'identifier': 'arm_control_core', 'progress': 'cmake'}
+[0.021467] (arm_control_core) JobProgress: {'identifier': 'arm_control_core', 'progress': 'build'}
+[0.022316] (arm_control_core) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fh1997/robot_ws/build/arm_control_core', '--', '-j16', '-l16'], 'cwd': '/home/fh1997/robot_ws/build/arm_control_core', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fh1997'), ('GIT_ASKPASS', '/home/fh1997/.vscode-server/bin/8b640eef5a6c6089c029249d48efa5c99adf7d51/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('MOTD_SHOWN', 'update-motd'), ('HOME', '/home/fh1997'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/fh1997'), ('TERM_PROGRAM_VERSION', '1.119.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-03639bb8-5329-4fb5-8c6b-c92988e235da.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/fh1997/.vscode-server/bin/8b640eef5a6c6089c029249d48efa5c99adf7d51/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/fh1997/.vscode-server/bin/8b640eef5a6c6089c029249d48efa5c99adf7d51/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/fh1997/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'fh1997'), ('NAME', 'UAVStation'), ('WSL_INTEROP', '/run/WSL/343_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/fh1997/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/fh1997/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/fh1997/.vscode-server/bin/8b640eef5a6c6089c029249d48efa5c99adf7d51/bin/remote-cli:/opt/ros/humble/bin:/home/fh1997/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/Program Files/IDE/Microsoft VS Code:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/dotnet/:/mnt/d/Program Files/Git/cmd:/mnt/d/Program Files/ScienceNet/Xshell8/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/d/Program Files/MATLAB/R2025a/runtime/win64:/mnt/d/Program Files/MATLAB/R2025a/bin:/mnt/d/Program Files/cursor/resources/app/bin:/mnt/d/Program Files/mingw64/bin:/mnt/c/Users/冯航/.cargo/bin:/mnt/d/Program Files/SoftWare/Python/Scripts/:/mnt/d/Program Files/SoftWare/Python/:/mnt/c/Users/冯航/AppData/Local/Microsoft/WindowsApps:/mnt/d/Program Files/IDE/Microsoft VS Code/bin:/mnt/d/AI Program/Ollama:/mnt/d/Program Files/cursor/resources/app/bin:/mnt/d/Program Files/mingw64/bin:/snap/bin:/home/fh1997/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/fh1997/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-81d0c00ad6b31cf1.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/fh1997/.vscode-server/data/User/workspaceStorage/aef18544894c46335082a25f1273fc6c/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-786bb6a62a.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/fh1997/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/fh1997/robot_ws/build/arm_control_core'), ('CONDA_EXE', '/home/fh1997/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099304] (-) TimerEvent: {}
+[0.143718] (arm_control_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target puma560_demo\x1b[0m\n'}
+[0.152042] (arm_control_core) StdoutLine: {'line': b'[ 28%] Built target motion_controller_node\n'}
+[0.159739] (arm_control_core) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o\x1b[0m\n'}
+[0.159941] (arm_control_core) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/ik_solver.cpp.o\x1b[0m\n'}
+[0.199430] (-) TimerEvent: {}
+[0.299776] (-) TimerEvent: {}
+[0.400080] (-) TimerEvent: {}
+[0.500435] (-) TimerEvent: {}
+[0.600798] (-) TimerEvent: {}
+[0.701184] (-) TimerEvent: {}
+[0.801527] (-) TimerEvent: {}
+[0.901926] (-) TimerEvent: {}
+[0.999829] (arm_control_core) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:2\x1b[m\x1b[K:\n'}
+[1.000060] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KJointLimit\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.000126] (arm_control_core) StderrLine: {'line': b'   29 |     std::vector<\x1b[01;31m\x1b[KJointLimit\x1b[m\x1b[K> joint_limits;\n'}
+[1.000160] (arm_control_core) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.000191] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[1.000221] (arm_control_core) StderrLine: {'line': b'   29 |     std::vector<JointLimit\x1b[01;31m\x1b[K>\x1b[m\x1b[K joint_limits;\n'}
+[1.000253] (arm_control_core) StderrLine: {'line': b'      |                           \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[1.000281] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 2 is invalid\n'}
+[1.002048] (-) TimerEvent: {}
+[1.094780] (arm_control_core) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:1\x1b[m\x1b[K:\n'}
+[1.095078] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KJointLimit\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.095170] (arm_control_core) StderrLine: {'line': b'   29 |     std::vector<\x1b[01;31m\x1b[KJointLimit\x1b[m\x1b[K> joint_limits;\n'}
+[1.095207] (arm_control_core) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.095238] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[1.095270] (arm_control_core) StderrLine: {'line': b'   29 |     std::vector<JointLimit\x1b[01;31m\x1b[K>\x1b[m\x1b[K joint_limits;\n'}
+[1.095300] (arm_control_core) StderrLine: {'line': b'      |                           \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[1.095328] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 2 is invalid\n'}
+[1.102159] (-) TimerEvent: {}
+[1.202429] (-) TimerEvent: {}
+[1.259543] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid clampJointLimits(std::vector<double>&, const std::vector<JointLimit>&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.259742] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:126:23:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kcomparison of integer expressions of different signedness: \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 and \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<double>::size_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Klong unsigned int\x1b[m\x1b[K\xe2\x80\x99} [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare\x07-Wsign-compare\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.259822] (arm_control_core) StderrLine: {'line': b'  126 |     for (int i = 0; \x1b[01;35m\x1b[Ki < q.size()\x1b[m\x1b[K; ++i) {\n'}
+[1.259893] (arm_control_core) StderrLine: {'line': b'      |                     \x1b[01;35m\x1b[K~~^~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.271439] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[Kvoid test_numericalIK(const RobotModel&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.271651] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:287:32:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot convert \xe2\x80\x98\x1b[01m\x1b[Kstd::vector<JointLimit>\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kint\x1b[m\x1b[K\xe2\x80\x99 in assignment\n'}
+[1.271715] (arm_control_core) StderrLine: {'line': b'  287 |         options.joint_limits = \x1b[01;31m\x1b[Kpuma_limits\x1b[m\x1b[K;\n'}
+[1.271769] (arm_control_core) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.271803] (arm_control_core) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[K|\x1b[m\x1b[K\n'}
+[1.271865] (arm_control_core) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[Kstd::vector<JointLimit>\x1b[m\x1b[K\n'}
+[1.302542] (-) TimerEvent: {}
+[1.314197] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:\x1b[m\x1b[K In function \xe2\x80\x98\x1b[01m\x1b[KIKResult solvePositionIK(const RobotModel&, const std::vector<double>&, const Vector3d&, const IKOptions&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.314407] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:224:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid initialization of reference of type \xe2\x80\x98\x1b[01m\x1b[Kconst std::vector<JointLimit>&\x1b[m\x1b[K\xe2\x80\x99 from expression of type \xe2\x80\x98\x1b[01m\x1b[Kconst int\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.314504] (arm_control_core) StderrLine: {'line': b'  224 |             clampJointLimits(q, \x1b[01;31m\x1b[Koptions.joint_limits\x1b[m\x1b[K);\n'}
+[1.314566] (arm_control_core) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K~~~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.314631] (arm_control_core) StderrLine: {'line': b'\x1b[01m\x1b[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:119:36:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kin passing argument 2 of \xe2\x80\x98\x1b[01m\x1b[Kvoid clampJointLimits(std::vector<double>&, const std::vector<JointLimit>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.314695] (arm_control_core) StderrLine: {'line': b'  119 |     \x1b[01;36m\x1b[Kconst std::vector<JointLimit>& joint_limits\x1b[m\x1b[K\n'}
+[1.314748] (arm_control_core) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.402663] (-) TimerEvent: {}
+[1.502979] (-) TimerEvent: {}
+[1.603295] (-) TimerEvent: {}
+[1.703621] (-) TimerEvent: {}
+[1.803957] (-) TimerEvent: {}
+[1.904249] (-) TimerEvent: {}
+[2.004573] (-) TimerEvent: {}
+[2.104914] (-) TimerEvent: {}
+[2.205313] (-) TimerEvent: {}
+[2.305755] (-) TimerEvent: {}
+[2.406106] (-) TimerEvent: {}
+[2.506499] (-) TimerEvent: {}
+[2.606811] (-) TimerEvent: {}
+[2.707101] (-) TimerEvent: {}
+[2.807430] (-) TimerEvent: {}
+[2.907699] (-) TimerEvent: {}
+[3.007972] (-) TimerEvent: {}
+[3.108293] (-) TimerEvent: {}
+[3.208596] (-) TimerEvent: {}
+[3.309086] (-) TimerEvent: {}
+[3.409482] (-) TimerEvent: {}
+[3.509869] (-) TimerEvent: {}
+[3.610177] (-) TimerEvent: {}
+[3.710508] (-) TimerEvent: {}
+[3.810835] (-) TimerEvent: {}
+[3.911180] (-) TimerEvent: {}
+[4.011531] (-) TimerEvent: {}
+[4.111868] (-) TimerEvent: {}
+[4.189077] (arm_control_core) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:76: CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o] Error 1\n'}
+[4.189263] (arm_control_core) StderrLine: {'line': b'gmake[2]: *** Waiting for unfinished jobs....\n'}
+[4.212015] (-) TimerEvent: {}
+[4.312414] (-) TimerEvent: {}
+[4.412704] (-) TimerEvent: {}
+[4.513023] (-) TimerEvent: {}
+[4.613319] (-) TimerEvent: {}
+[4.713615] (-) TimerEvent: {}
+[4.813927] (-) TimerEvent: {}
+[4.914240] (-) TimerEvent: {}
+[5.014598] (-) TimerEvent: {}
+[5.114926] (-) TimerEvent: {}
+[5.137303] (arm_control_core) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:118: CMakeFiles/puma560_demo.dir/src/robot_model/ik_solver.cpp.o] Error 1\n'}
+[5.138121] (arm_control_core) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/puma560_demo.dir/all] Error 2\n'}
+[5.138675] (arm_control_core) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[5.138885] (arm_control_core) CommandEnded: {'returncode': 2}
+[5.158406] (arm_control_core) JobEnded: {'identifier': 'arm_control_core', 'rc': 2}
+[5.169302] (-) EventReactorShutdown: {}

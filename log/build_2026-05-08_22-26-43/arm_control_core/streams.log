@@ -1,0 +1,31 @@
+[0.014s] Invoking command in '/home/fh1997/robot_ws/build/arm_control_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/fh1997/robot_ws/build/arm_control_core -- -j16 -l16
+[0.073s] [35m[1mConsolidate compiler generated dependencies of target puma560_demo[0m
+[0.080s] [ 33%] Built target motion_controller_node
+[0.084s] [ 50%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o[0m
+[1.088s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kbool solvePositionIK(const RobotModel&, std::vector<double>&, const Vector3d&, int, double)[m[K’:
+[1.088s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:90:22:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcondition_number[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.088s]    90 |         const double [01;35m[Kcondition_number[m[K = sigma_max / std::max(sigma_min, 1e-8);
+[1.088s]       |                      [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[7.998s] [ 66%] [32m[1mLinking CXX executable puma560_demo[0m
+[8.293s] [100%] Built target puma560_demo
+[8.300s] Invoked command in '/home/fh1997/robot_ws/build/arm_control_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/fh1997/robot_ws/build/arm_control_core -- -j16 -l16
+[8.306s] Invoking command in '/home/fh1997/robot_ws/build/arm_control_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/fh1997/robot_ws/build/arm_control_core
+[8.310s] -- Install configuration: ""
+[8.311s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/motion_controller_node
+[8.311s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/puma560_demo
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/package_run_dependencies/arm_control_core
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/parent_prefix_path/arm_control_core
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.sh
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.dsv
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/path.sh
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/path.dsv
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.bash
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.sh
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.zsh
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.dsv
+[8.314s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.dsv
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/packages/arm_control_core
+[8.314s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig.cmake
+[8.315s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig-version.cmake
+[8.315s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.xml
+[8.316s] Invoked command in '/home/fh1997/robot_ws/build/arm_control_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/fh1997/robot_ws/build/arm_control_core

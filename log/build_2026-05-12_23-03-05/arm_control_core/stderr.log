@@ -1,0 +1,4 @@
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kvoid test_numericalIK(const RobotModel&)[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:284:29:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  284 |         [01;35m[Koptions.max_delta_q == max_delta_q[m[K;
+      |         [01;35m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K

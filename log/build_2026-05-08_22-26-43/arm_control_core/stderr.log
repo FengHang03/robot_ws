@@ -1,0 +1,4 @@
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kbool solvePositionIK(const RobotModel&, std::vector<double>&, const Vector3d&, int, double)[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:90:22:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcondition_number[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   90 |         const double [01;35m[Kcondition_number[m[K = sigma_max / std::max(sigma_min, 1e-8);
+      |                      [01;35m[K^~~~~~~~~~~~~~~~[m[K

@@ -1,0 +1,42 @@
+[35m[1mConsolidate compiler generated dependencies of target puma560_demo[0m
+[ 28%] Built target motion_controller_node
+[ 42%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/ik_solver.cpp.o[0m
+In file included from [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:2[m[K:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:17:[m[K [01;31m[Kerror: [m[K‘[01m[KJointLimit[m[K’ was not declared in this scope
+   29 |     std::vector<[01;31m[KJointLimit[m[K> joint_limits;
+      |                 [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:27:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   29 |     std::vector<JointLimit[01;31m[K>[m[K joint_limits;
+      |                           [01;31m[K^[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:27:[m[K [01;31m[Kerror: [m[Ktemplate argument 2 is invalid
+In file included from [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:1[m[K:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:17:[m[K [01;31m[Kerror: [m[K‘[01m[KJointLimit[m[K’ was not declared in this scope
+   29 |     std::vector<[01;31m[KJointLimit[m[K> joint_limits;
+      |                 [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:27:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   29 |     std::vector<JointLimit[01;31m[K>[m[K joint_limits;
+      |                           [01;31m[K^[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:29:27:[m[K [01;31m[Kerror: [m[Ktemplate argument 2 is invalid
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:[m[K In function ‘[01m[Kvoid clampJointLimits(std::vector<double>&, const std::vector<JointLimit>&)[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:126:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  126 |     for (int i = 0; [01;35m[Ki < q.size()[m[K; ++i) {
+      |                     [01;35m[K~~^~~~~~~~~~[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kvoid test_numericalIK(const RobotModel&)[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:287:32:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kstd::vector<JointLimit>[m[K’ to ‘[01m[Kint[m[K’ in assignment
+  287 |         options.joint_limits = [01;31m[Kpuma_limits[m[K;
+      |                                [01;31m[K^~~~~~~~~~~[m[K
+      |                                [01;31m[K|[m[K
+      |                                [01;31m[Kstd::vector<JointLimit>[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:[m[K In function ‘[01m[KIKResult solvePositionIK(const RobotModel&, const std::vector<double>&, const Vector3d&, const IKOptions&)[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:224:41:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[Kconst std::vector<JointLimit>&[m[K’ from expression of type ‘[01m[Kconst int[m[K’
+  224 |             clampJointLimits(q, [01;31m[Koptions.joint_limits[m[K);
+      |                                 [01;31m[K~~~~~~~~^~~~~~~~~~~~[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:119:36:[m[K [01;36m[Knote: [m[Kin passing argument 2 of ‘[01m[Kvoid clampJointLimits(std::vector<double>&, const std::vector<JointLimit>&)[m[K’
+  119 |     [01;36m[Kconst std::vector<JointLimit>& joint_limits[m[K
+      |     [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:76: CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:118: CMakeFiles/puma560_demo.dir/src/robot_model/ik_solver.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/puma560_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

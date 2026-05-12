@@ -1,0 +1,27 @@
+[0.009s] Invoking command in '/home/fh1997/robot_ws/build/arm_control_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/fh1997/robot_ws/build/arm_control_core -- -j16 -l16
+[0.031s] [35m[1mConsolidate compiler generated dependencies of target puma560_demo[0m
+[0.038s] [ 28%] Built target motion_controller_node
+[0.041s] [ 42%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/ik_solver.cpp.o[0m
+[6.999s] [ 57%] [32m[1mLinking CXX executable puma560_demo[0m
+[7.430s] [100%] Built target puma560_demo
+[7.438s] Invoked command in '/home/fh1997/robot_ws/build/arm_control_core' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/fh1997/robot_ws/build/arm_control_core -- -j16 -l16
+[7.444s] Invoking command in '/home/fh1997/robot_ws/build/arm_control_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/fh1997/robot_ws/build/arm_control_core
+[7.448s] -- Install configuration: ""
+[7.448s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/motion_controller_node
+[7.449s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/puma560_demo
+[7.452s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/package_run_dependencies/arm_control_core
+[7.452s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/parent_prefix_path/arm_control_core
+[7.452s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.sh
+[7.452s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.dsv
+[7.453s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/path.sh
+[7.453s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/path.dsv
+[7.453s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.bash
+[7.453s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.sh
+[7.453s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.zsh
+[7.453s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.dsv
+[7.453s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.dsv
+[7.453s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/packages/arm_control_core
+[7.453s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig.cmake
+[7.453s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig-version.cmake
+[7.453s] -- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.xml
+[7.455s] Invoked command in '/home/fh1997/robot_ws/build/arm_control_core' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/fh1997/robot_ws/build/arm_control_core

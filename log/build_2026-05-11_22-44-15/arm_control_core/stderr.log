@@ -1,0 +1,15 @@
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:8:17:[m[K [01;31m[Kerror: [m[Kdefault argument given for parameter 2 of ‘[01m[KEigen::MatrixXd pseudoInverse(const MatrixXd&, double)[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+    8 | Eigen::MatrixXd [01;31m[KpseudoInverse[m[K(
+      |                 [01;31m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:1[m[K:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.hpp:28:17:[m[K [01;36m[Knote: [m[Kprevious specification in ‘[01m[KEigen::MatrixXd pseudoInverse(const MatrixXd&, double)[m[K’ here
+   28 | Eigen::MatrixXd [01;36m[KpseudoInverse[m[K(
+      |                 [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:[m[K In function ‘[01m[KEigen::MatrixXd pseudoInverse(const MatrixXd&, double)[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:10:12:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktolerance[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   10 |     [01;35m[Kdouble tolerance = 1e-6[m[K
+      |     [01;35m[K~~~~~~~^~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:118: CMakeFiles/puma560_demo.dir/src/robot_model/ik_solver.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/puma560_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

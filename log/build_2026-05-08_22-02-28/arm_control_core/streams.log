@@ -1,0 +1,80 @@
+[0.013s] Invoking command in '/home/fh1997/robot_ws/build/arm_control_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/fh1997/robot_ws/src/arm_control_core -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/fh1997/robot_ws/install/arm_control_core
+[0.178s] -- The C compiler identification is GNU 11.4.0
+[2.027s] -- The CXX compiler identification is GNU 11.4.0
+[2.581s] -- Detecting C compiler ABI info
+[2.845s] -- Detecting C compiler ABI info - done
+[2.849s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.849s] -- Detecting C compile features
+[2.850s] -- Detecting C compile features - done
+[2.852s] -- Detecting CXX compiler ABI info
+[3.060s] -- Detecting CXX compiler ABI info - done
+[3.064s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.064s] -- Detecting CXX compile features
+[3.067s] -- Detecting CXX compile features - done
+[3.068s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.165s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.218s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[3.467s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.470s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.474s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.480s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.490s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.515s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.516s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.948s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[8.460s] -- Found FastRTPS: /opt/ros/humble/include  
+[13.093s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[13.098s] -- Looking for pthread.h
+[13.330s] -- Looking for pthread.h - found
+[13.331s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[13.518s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[13.519s] -- Found Threads: TRUE  
+[13.563s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[13.617s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[13.617s] -- Configured cppcheck include dirs: /home/fh1997/robot_ws/src/arm_control_core/src/robot_model
+[13.617s] -- Configured cppcheck exclude dirs and/or files: 
+[13.617s] -- Added test 'flake8' to check Python code syntax and style conventions
+[13.618s] -- Added test 'lint_cmake' to check CMake code style
+[13.619s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[13.619s] -- Added test 'uncrustify' to check C / C++ code style
+[13.620s] -- Configured uncrustify additional arguments: 
+[13.620s] -- Added test 'xmllint' to check XML markup files
+[13.621s] -- Configuring done
+[13.638s] -- Generating done
+[13.642s] -- Build files have been written to: /home/fh1997/robot_ws/build/arm_control_core
+[13.650s] Invoked command in '/home/fh1997/robot_ws/build/arm_control_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/fh1997/robot_ws/src/arm_control_core -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/fh1997/robot_ws/install/arm_control_core
+[13.652s] Invoking command in '/home/fh1997/robot_ws/build/arm_control_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/fh1997/robot_ws/build/arm_control_core -- -j16 -l16
+[13.688s] [ 16%] [32mBuilding CXX object CMakeFiles/motion_controller_node.dir/src/motion_controller_node.cpp.o[0m
+[13.691s] [ 50%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/robot_model.cpp.o[0m
+[13.691s] [ 50%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o[0m
+[13.691s] [ 66%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/dh_transform.cpp.o[0m
+[14.855s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kbool solvePositionIK(const RobotModel&, std::vector<double>&, const Vector3d&, int, double, double)[m[K’:
+[14.855s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:59:12:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstep_size[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[14.855s]    59 |     [01;35m[Kdouble step_size = 0.5[m[K)
+[14.855s]       |     [01;35m[K~~~~~~~^~~~~~~~~~~~~~~[m[K
+[16.508s] [ 83%] [32m[1mLinking CXX executable motion_controller_node[0m
+[16.899s] [ 83%] Built target motion_controller_node
+[22.019s] [100%] [32m[1mLinking CXX executable puma560_demo[0m
+[22.337s] [100%] Built target puma560_demo
+[22.348s] Invoked command in '/home/fh1997/robot_ws/build/arm_control_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/fh1997/robot_ws/build/arm_control_core -- -j16 -l16
+[22.355s] Invoking command in '/home/fh1997/robot_ws/build/arm_control_core': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/fh1997/robot_ws/build/arm_control_core
+[22.360s] -- Install configuration: ""
+[22.360s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/motion_controller_node
+[22.360s] -- Set runtime path of "/home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/motion_controller_node" to ""
+[22.361s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/puma560_demo
+[22.363s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/package_run_dependencies/arm_control_core
+[22.363s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/parent_prefix_path/arm_control_core
+[22.364s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.sh
+[22.364s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.dsv
+[22.364s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/path.sh
+[22.364s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/path.dsv
+[22.364s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.bash
+[22.365s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.sh
+[22.365s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.zsh
+[22.365s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.dsv
+[22.365s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.dsv
+[22.365s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/packages/arm_control_core
+[22.365s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig.cmake
+[22.365s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig-version.cmake
+[22.365s] -- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.xml
+[22.368s] Invoked command in '/home/fh1997/robot_ws/build/arm_control_core' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/fh1997/robot_ws/build/arm_control_core

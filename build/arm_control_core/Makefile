@@ -271,6 +271,30 @@ src/robot_model/dh_transform.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/dh_transform.cpp.s
 .PHONY : src/robot_model/dh_transform.cpp.s
 
+src/robot_model/ik_solver.o: src/robot_model/ik_solver.cpp.o
+.PHONY : src/robot_model/ik_solver.o
+
+# target to build an object file
+src/robot_model/ik_solver.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/ik_solver.cpp.o
+.PHONY : src/robot_model/ik_solver.cpp.o
+
+src/robot_model/ik_solver.i: src/robot_model/ik_solver.cpp.i
+.PHONY : src/robot_model/ik_solver.i
+
+# target to preprocess a source file
+src/robot_model/ik_solver.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/ik_solver.cpp.i
+.PHONY : src/robot_model/ik_solver.cpp.i
+
+src/robot_model/ik_solver.s: src/robot_model/ik_solver.cpp.s
+.PHONY : src/robot_model/ik_solver.s
+
+# target to generate assembly for a file
+src/robot_model/ik_solver.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/ik_solver.cpp.s
+.PHONY : src/robot_model/ik_solver.cpp.s
+
 src/robot_model/puma560_demo.o: src/robot_model/puma560_demo.cpp.o
 .PHONY : src/robot_model/puma560_demo.o
 
@@ -342,6 +366,9 @@ help:
 	@echo "... src/robot_model/dh_transform.o"
 	@echo "... src/robot_model/dh_transform.i"
 	@echo "... src/robot_model/dh_transform.s"
+	@echo "... src/robot_model/ik_solver.o"
+	@echo "... src/robot_model/ik_solver.i"
+	@echo "... src/robot_model/ik_solver.s"
 	@echo "... src/robot_model/puma560_demo.o"
 	@echo "... src/robot_model/puma560_demo.i"
 	@echo "... src/robot_model/puma560_demo.s"

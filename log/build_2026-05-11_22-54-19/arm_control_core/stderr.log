@@ -1,0 +1,7 @@
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kvoid test_numericalIK(const RobotModel&)[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:249:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kq[m[K’ was not declared in this scope
+  249 |         puma.endEffectorPosition([01;31m[Kq[m[K);
+      |                                  [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:76: CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/puma560_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

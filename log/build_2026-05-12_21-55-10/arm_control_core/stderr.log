@@ -1,0 +1,4 @@
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:[m[K In function ‘[01m[Kvoid clampJointLimits(std::vector<double>&, const std::vector<JointLimit>&)[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp:126:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<double>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  126 |     for (int i = 0; [01;35m[Ki < q.size()[m[K; ++i) {
+      |                     [01;35m[K~~^~~~~~~~~~[m[K

@@ -1,0 +1,16 @@
+[0.008s] Invoking command in '/home/fh1997/robot_ws/build/arm_control_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/fh1997/robot_ws/build/arm_control_core -- -j16 -l16
+[0.031s] [35m[1mConsolidate compiler generated dependencies of target puma560_demo[0m
+[0.037s] [ 28%] Built target motion_controller_node
+[0.041s] [ 42%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o[0m
+[0.907s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kvoid test_numericalIK(const RobotModel&)[m[K’:
+[0.907s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:249:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kq[m[K’ was not declared in this scope
+[0.907s]   249 |         puma.endEffectorPosition([01;31m[Kq[m[K);
+[0.907s]       |                                  [01;31m[K^[m[K
+[0.917s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:260:26:[m[K [01;31m[Kerror: [m[K‘[01m[Klambdas[m[K’ was not declared in this scope; did you mean ‘[01m[Klambda[m[K’?
+[0.917s]   260 |     for (double lambda : [01;31m[Klambdas[m[K)
+[0.917s]       |                          [01;31m[K^~~~~~~[m[K
+[0.917s]       |                          [32m[Klambda[m[K
+[3.298s] gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:76: CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o] Error 1
+[3.299s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/puma560_demo.dir/all] Error 2
+[3.299s] gmake: *** [Makefile:146: all] Error 2
+[3.300s] Invoked command in '/home/fh1997/robot_ws/build/arm_control_core' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/fh1997/robot_ws/build/arm_control_core -- -j16 -l16

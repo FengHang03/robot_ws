@@ -1,4 +1,5 @@
 #include "robot_model.hpp"
+#include "ik_solver.hpp"
 
 #include <Eigen/Dense>
 
@@ -9,6 +10,74 @@
 #include <array>
 #include <fstream>
 #include <iomanip>
+
+
+bool solvePositionIK(
+    const RobotModel& robot,
+    std::vector<double>& q,
+    const Eigen::Vector3d& target_position,
+    int max_iterations = 240,
+    double tolerance = 1e-4
+    // double step_size = 0.5
+) 
+{
+    for (int iter = 0; iter < max_iterations; ++iter) {
+        const Eigen::Vector3d current_position = 
+            robot.endEffectorPosition(q);
+        
+        const Eigen::Vector3d error = 
+            target_position - current_position;
+
+        const double error_norm = error.norm();
+
+        std::cout << "iter " << iter
+                  << " error: " << error_norm << "\n";
+
+        if (error_norm < tolerance) {
+            return true;
+        }
+
+        const Eigen::MatrixXd J = 
+            robot.geometricJacobian(q);
+
+        const Eigen::MatrixXd Jv = 
+            J.block(0, 0, 3, robot.dof());
+
+        Eigen::JacobiSVD<Eigen::MatrixXd> svd(Jv);
+        const auto singular_values = svd.singularValues();
+
+        const double sigma_max = singular_values(0);
+        const double sigma_min = singular_values(singular_values.size() - 1);
+
+        const double condition_number = sigma_max / std::max(sigma_min, 1e-8);
+
+        std::cout << "singular values: "
+                << svd.singularValues().transpose()
+                << std::endl;
+        
+        std::cout << "condition number: "
+                << condition_number
+                << std::endl;        
+
+        // const Eigen::VectorXd dq = 
+        //     step_size * pseudoInverse(Jv) * error;
+        
+        double lambda = 0.01;
+
+        const Eigen::VectorXd dq =
+            dampedLeastSquares(Jv, error, lambda);
+
+        for (std::size_t i = 0; i < q.size(); ++i) {
+            q[i] += dq(i);
+        }
+        std::cout << "iter " << iter
+          << " error: " << error_norm
+          << " dq_norm: " << dq.norm()
+          << "\n";
+    }
+
+    return false;
+}
 
 RobotModel createPuma560()
 {
@@ -105,36 +174,6 @@ public:
         };
     }
 
-    // std::vector<JointVec> generateSamples(std::size_t N) const
-    // {
-    //     std::vector<JointVec> samples;
-    //     samples.reserve(N);
-
-    //     std::random_device rd;
-    //     std::mt19937 gen(rd());
-
-    //     std::uniform_real_distribution<double> j1(-160.0*M_PI/180.0,  160.0*M_PI/180.0);
-    //     std::uniform_real_distribution<double> j2(-225.0*M_PI/180.0,   45.0*M_PI/180.0);
-    //     std::uniform_real_distribution<double> j3(-45.0*M_PI/180.0,  225.0*M_PI/180.0);
-    //     std::uniform_real_distribution<double> j4(-110.0*M_PI/180.0, 170.0*M_PI/180.0);
-    //     std::uniform_real_distribution<double> j5(-100.0*M_PI/180.0, 100.0*M_PI/180.0);
-    //     std::uniform_real_distribution<double> j6(-266.0*M_PI/180.0, 266.0*M_PI/180.0);
-
-    //     for (std::size_t i = 0; i < N; ++i)
-    //     {
-    //         JointVec sample;
-    //         sample[0] = j1(gen);
-    //         sample[1] = j2(gen);
-    //         sample[2] = j3(gen);
-    //         sample[3] = j4(gen);
-    //         sample[4] = j5(gen);
-    //         sample[5] = j6(gen);
-    //         samples.push_back(sample);
-    //     }
-
-    //     return samples;
-    // }
-
 private:
     std::random_device rd_;
     std::mt19937 gen_;
@@ -195,6 +234,106 @@ void checkPositionJacobianFiniteDifference (const RobotModel& robot, const std::
     }
 }
 
+void test_numericalIK(const RobotModel& puma) {
+    std::vector<double> q_initial =
+    {
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+    };
+
+    Eigen::Vector3d start_position =
+        puma.endEffectorPosition(q_initial);
+
+    std::cout << "Start position:\n"
+            << start_position << "\n\n";
+
+    Eigen::Vector3d target_position =
+        start_position + Eigen::Vector3d(1.0, 0.0, 0.5);
+
+    std::cout << "Target position:\n"
+            << target_position << "\n\n";
+
+    std::vector<double> lambdas =
+    {
+        0.001,
+        0.005,
+        0.01,
+        0.05,
+        0.1
+    };
+    const double lambda = 0.01;
+    std::vector<double> max_delta_qs =
+    {
+        0.02,
+        0.05,
+        0.1,
+        0.2,
+    };
+
+
+    for (double max_delta_q : max_delta_qs)
+    {
+        IKOptions options;
+        options.lambda = lambda;
+        options.use_damped_least_squares = true;
+        options.verbose = false;
+        options.max_delta_q = max_delta_q;
+
+        std::vector<JointLimit> puma_limits =
+        {
+            {-160.0 * M_PI / 180.0, 160.0 * M_PI / 180.0},
+            {-225.0 * M_PI / 180.0,  45.0 * M_PI / 180.0},
+            { -45.0 * M_PI / 180.0, 225.0 * M_PI / 180.0},
+            {-110.0 * M_PI / 180.0, 170.0 * M_PI / 180.0},
+            {-100.0 * M_PI / 180.0, 100.0 * M_PI / 180.0},
+            {-266.0 * M_PI / 180.0, 266.0 * M_PI / 180.0}
+        };
+
+        options.use_joint_limits = true;
+        options.joint_limits = puma_limits;
+
+        IKResult result =
+            solvePositionIK(
+                puma,
+                q_initial,
+                target_position,
+                options);
+
+        std::cout << "lambda: " << lambda
+                << " success: " << std::boolalpha << result.success
+                << " iterations: " << result.iterations
+                << " final_error: " << result.final_error
+                << " max dq norm: " << result.max_dq_norm
+                << " condition number range: " << result.min_condition
+                << " - " << result.max_condition
+                << "\n";
+    }
+
+    // std::cout << "\nIK success: "
+    //         << std::boolalpha
+    //         << result.success
+    //         << "\n";
+
+    // std::cout << "Iterations: "
+    //         << result.iterations
+    //         << "\n";
+
+    // std::cout << "Final error: "
+    //         << result.final_error
+    //         << "\n";
+
+    // std::cout << "Final q [rad]:\n";
+    // for (double qi : result.q_solution)
+    // {
+    //     std::cout << qi << " ";
+    // }
+    std::cout << "\n";
+}
+
 int main()
 {
     RobotModel puma = createPuma560();
@@ -224,28 +363,29 @@ int main()
     {
         try
         {
-            auto q = sampler.sample();
-            std::vector<double> q_vector(q.begin(), q.end());
+            test_numericalIK(puma);
+            // auto q = sampler.sample();
+            // std::vector<double> q_vector(q.begin(), q.end());
 
             // Eigen::Matrix4d T06 = puma.forwardKinematics(q_vector);
 
             // Eigen::Vector3d p = T06.block<3, 1>(0, 3);
 
-            auto chain = puma.computeTransformChain(q_vector);
+            // auto chain = puma.computeTransformChain(q_vector);
 
-            std::cout << "Transform chain size: "
-                    << chain.size() << "\n\n";
+            // std::cout << "Transform chain size: "
+            //         << chain.size() << "\n\n";
 
 
-            checkPositionJacobianFiniteDifference(puma, q_vector);
+            // checkPositionJacobianFiniteDifference(puma, q_vector);
 
-            for (std::size_t i = 0; i < chain.size(); ++i)
-            {
-                Eigen::Vector3d p = chain[i].block<3, 1>(0, 3);
+            // for (std::size_t i = 0; i < chain.size(); ++i)
+            // {
+            //     Eigen::Vector3d p = chain[i].block<3, 1>(0, 3);
 
-                std::cout << "Frame " << i << " origin [m]: "
-                        << p.transpose() << "\n";
-            }
+            //     std::cout << "Frame " << i << " origin [m]: "
+            //             << p.transpose() << "\n";
+            // }
 
             // for (double angle : q)
             // {

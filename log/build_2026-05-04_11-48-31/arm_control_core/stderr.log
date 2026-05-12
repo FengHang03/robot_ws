@@ -1,7 +1,0 @@
-[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kint main()[m[K’:
-[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:198:29:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kp[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
-  198 |             Eigen::Vector3d [01;35m[Kp[m[K = T06.block<3, 1>(0, 3);
-      |                             [01;35m[K^[m[K
-[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:174:18:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KN[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
-  174 |     const size_t [01;35m[KN[m[K = 100000;
-      |                  [01;35m[K^[m[K
