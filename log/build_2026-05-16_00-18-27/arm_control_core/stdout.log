@@ -1,0 +1,3 @@
+[35m[1mConsolidate compiler generated dependencies of target puma560_demo[0m
+[ 25%] Built target motion_controller_node
+[ 37%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/trajectory_generator.cpp.o[0m

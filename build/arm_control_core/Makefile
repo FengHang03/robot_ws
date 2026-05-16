@@ -343,6 +343,30 @@ src/robot_model/robot_model.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/robot_model.cpp.s
 .PHONY : src/robot_model/robot_model.cpp.s
 
+src/robot_model/trajectory_generator.o: src/robot_model/trajectory_generator.cpp.o
+.PHONY : src/robot_model/trajectory_generator.o
+
+# target to build an object file
+src/robot_model/trajectory_generator.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/trajectory_generator.cpp.o
+.PHONY : src/robot_model/trajectory_generator.cpp.o
+
+src/robot_model/trajectory_generator.i: src/robot_model/trajectory_generator.cpp.i
+.PHONY : src/robot_model/trajectory_generator.i
+
+# target to preprocess a source file
+src/robot_model/trajectory_generator.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/trajectory_generator.cpp.i
+.PHONY : src/robot_model/trajectory_generator.cpp.i
+
+src/robot_model/trajectory_generator.s: src/robot_model/trajectory_generator.cpp.s
+.PHONY : src/robot_model/trajectory_generator.s
+
+# target to generate assembly for a file
+src/robot_model/trajectory_generator.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/puma560_demo.dir/build.make CMakeFiles/puma560_demo.dir/src/robot_model/trajectory_generator.cpp.s
+.PHONY : src/robot_model/trajectory_generator.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -375,6 +399,9 @@ help:
 	@echo "... src/robot_model/robot_model.o"
 	@echo "... src/robot_model/robot_model.i"
 	@echo "... src/robot_model/robot_model.s"
+	@echo "... src/robot_model/trajectory_generator.o"
+	@echo "... src/robot_model/trajectory_generator.i"
+	@echo "... src/robot_model/trajectory_generator.s"
 .PHONY : help
 
 

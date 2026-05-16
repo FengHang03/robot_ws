@@ -1,5 +1,6 @@
 #include "robot_model.hpp"
 #include "ik_solver.hpp"
+#include "trajectory_generator.hpp"
 
 #include <Eigen/Dense>
 
@@ -234,28 +235,9 @@ void checkPositionJacobianFiniteDifference (const RobotModel& robot, const std::
     }
 }
 
-void test_numericalIK(const RobotModel& puma) {
-    std::vector<double> q_initial =
-    {
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-    };
-
-    Eigen::Vector3d start_position =
-        puma.endEffectorPosition(q_initial);
-
-    std::cout << "Start position:\n"
-            << start_position << "\n\n";
-
-    Eigen::Vector3d target_position =
-        start_position + Eigen::Vector3d(1.0, 0.0, 0.5);
-
-    std::cout << "Target position:\n"
-            << target_position << "\n\n";
+void test_numericalIK(const RobotModel& puma,
+                      std::vector<double>& q_initial,
+                      Eigen::Vector3d& target_position) {
 
     std::vector<double> lambdas =
     {
@@ -334,6 +316,73 @@ void test_numericalIK(const RobotModel& puma) {
     std::cout << "\n";
 }
 
+void exportTrajectoryToCSV(
+    const std::vector<TrajectoryPoint>& trajectory,
+    const std::string& filename
+) {
+    std::ofstream file(filename);
+
+    file << "time,x,y,z,vx,vy,vz\n";
+
+    for (const auto& point : trajectory) {
+        file << point.time << ","
+             << point.position.x() << ","
+             << point.position.y() << ","
+             << point.position.z() << ","
+             << point.velocity.x() << ","
+             << point.velocity.y() << ","
+             << point.velocity.z() << "\n";
+    }
+
+    file.close();
+
+    std::cout << "Trajectory saved to "
+              << filename <<"\n"; 
+}
+
+void plotTrajetory(std::vector<TrajectoryPoint>& trajectory) {
+    const double s_dot_tau =
+        computeTimeScalingDerivative(tau, scaling_type);
+
+    const double s_dot_time =
+        s_dot_tau / duration;
+
+    const Eigen::Vector3d velocity =
+        s_dot_time * displacement;
+}
+
+void testTrajetory(
+                    Eigen::Vector3d& start_position,
+                    Eigen::Vector3d& target_position) {
+    
+    const double duration =5.0;
+    const double dt = 0.05;
+
+    auto trajectory = 
+        generateCartesianLineTrajectory(start_position, 
+                                        target_position, 
+                                        duration, 
+                                        dt, 
+                                        TimeScalingType::Quintic);
+
+    exportTrajectoryToCSV(
+                        trajectory,
+                        "trajectory_points.csv");
+
+    std::cout << "Generated trajectory points: "
+              << trajectory.size()
+              << "\n";
+
+    std::cout << "Start point:\n"
+              << trajectory.front().position
+              << "\n\n";
+
+    std::cout << "End point:\n"
+              << trajectory.back().position
+              << "\n\n";
+
+}
+
 int main()
 {
     RobotModel puma = createPuma560();
@@ -363,7 +412,30 @@ int main()
     {
         try
         {
-            test_numericalIK(puma);
+            std::vector<double> q_initial =
+            {
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+            };
+
+            Eigen::Vector3d start_position =
+                puma.endEffectorPosition(q_initial);
+
+            std::cout << "Start position:\n"
+                    << start_position << "\n\n";
+
+            Eigen::Vector3d target_position =
+                start_position + Eigen::Vector3d(0.2, -0.15, 0.15);
+
+            std::cout << "Target position:\n"
+                    << target_position << "\n\n";
+
+            // test_numericalIK(puma, q_initial, start_position, target_position);
+            testTrajetory(start_position, target_position);
             // auto q = sampler.sample();
             // std::vector<double> q_vector(q.begin(), q.end());
 

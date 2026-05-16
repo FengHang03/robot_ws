@@ -23,5 +23,10 @@
   "directory": "/home/fh1997/robot_ws/build/arm_control_core",
   "command": "/usr/bin/c++  -I/home/fh1997/robot_ws/src/arm_control_core/src/robot_model -isystem /usr/include/eigen3 -Wall -Wextra -Wpedantic -o CMakeFiles/puma560_demo.dir/src/robot_model/ik_solver.cpp.o -c /home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp",
   "file": "/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/ik_solver.cpp"
+},
+{
+  "directory": "/home/fh1997/robot_ws/build/arm_control_core",
+  "command": "/usr/bin/c++  -I/home/fh1997/robot_ws/src/arm_control_core/src/robot_model -isystem /usr/include/eigen3 -Wall -Wextra -Wpedantic -o CMakeFiles/puma560_demo.dir/src/robot_model/trajectory_generator.cpp.o -c /home/fh1997/robot_ws/src/arm_control_core/src/robot_model/trajectory_generator.cpp",
+  "file": "/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/trajectory_generator.cpp"
 }
 ]

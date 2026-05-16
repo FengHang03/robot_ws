@@ -1,0 +1,23 @@
+[0.008s] Invoking command in '/home/fh1997/robot_ws/build/arm_control_core': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/fh1997/robot_ws/build/arm_control_core -- -j16 -l16
+[0.038s] [35m[1mConsolidate compiler generated dependencies of target puma560_demo[0m
+[0.044s] [ 28%] Built target motion_controller_node
+[0.049s] [ 42%] [32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o[0m
+[0.884s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kvoid test_numericalIK(const RobotModel&, std::vector<double>&, Eigen::Vector3d&, Eigen::Vector3d&)[m[K’:
+[0.884s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:240:40:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstart_position[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[0.884s]   240 |                       [01;35m[KEigen::Vector3d& start_position[m[K,
+[0.884s]       |                       [01;35m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+[0.887s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kvoid testTrajetory(RobotModel&, std::vector<double>&, Eigen::Vector3d&, Eigen::Vector3d&)[m[K’:
+[0.887s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:344:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpuma[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[0.887s]   344 | void testTrajetory( [01;35m[KRobotModel& puma[m[K,
+[0.887s]       |                     [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[0.887s] [01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:345:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kq_initial[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[0.887s]   345 |                     [01;35m[Kstd::vector<double>& q_initial[m[K,
+[0.887s]       |                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+[5.347s] [ 57%] [32m[1mLinking CXX executable puma560_demo[0m
+[5.871s] /usr/bin/ld: CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o: in function `testTrajetory(RobotModel&, std::vector<double, std::allocator<double> >&, Eigen::Matrix<double, 3, 1, 0, 3, 1>&, Eigen::Matrix<double, 3, 1, 0, 3, 1>&)':
+[5.871s] puma560_demo.cpp:(.text+0x1b7f): undefined reference to `generateCartesianLineTrajectory(Eigen::Matrix<double, 3, 1, 0, 3, 1> const&, Eigen::Matrix<double, 3, 1, 0, 3, 1> const&, double, double, TimeScalingType)'
+[5.898s] collect2: error: ld returned 1 exit status
+[5.899s] gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:145: puma560_demo] Error 1
+[5.900s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/puma560_demo.dir/all] Error 2
+[5.900s] gmake: *** [Makefile:146: all] Error 2
+[5.902s] Invoked command in '/home/fh1997/robot_ws/build/arm_control_core' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/fh1997/robot_ws/build/arm_control_core -- -j16 -l16

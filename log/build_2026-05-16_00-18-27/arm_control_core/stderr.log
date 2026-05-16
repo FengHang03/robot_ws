@@ -1,0 +1,10 @@
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/trajectory_generator.cpp:[m[K In function ‘[01m[Kstd::vector<TrajectoryPoint> generateCartesianLineTrajectory(const Vector3d&, const Vector3d&, double, double, TimeScalingType)[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/trajectory_generator.cpp:132:25:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[KEigen::Vector3d velocity[m[K’
+  132 |         Eigen::Vector3d [01;31m[Kvelocity[m[K =
+      |                         [01;31m[K^~~~~~~~[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/trajectory_generator.cpp:126:31:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[Kconst Vector3d velocity[m[K’
+  126 |         const Eigen::Vector3d [01;36m[Kvelocity[m[K =
+      |                               [01;36m[K^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:132: CMakeFiles/puma560_demo.dir/src/robot_model/trajectory_generator.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/puma560_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

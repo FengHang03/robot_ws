@@ -1,0 +1,10 @@
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kint main()[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:427:27:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[KEigen::Vector3d&[m[K’ {aka ‘[01m[KEigen::Matrix<double, 3, 1>&[m[K’} from expression of type ‘[01m[KRobotModel[m[K’
+  427 |             testTrajetory([01;31m[Kpuma[m[K, q_initial, start_position, target_position);
+      |                           [01;31m[K^~~~[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:344:38:[m[K [01;36m[Knote: [m[Kin passing argument 1 of ‘[01m[Kvoid testTrajetory(Eigen::Vector3d&, Eigen::Vector3d&)[m[K’
+  344 |                     [01;36m[KEigen::Vector3d& start_position[m[K,
+      |                     [01;36m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:76: CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/puma560_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

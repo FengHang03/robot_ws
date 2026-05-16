@@ -1,0 +1,6 @@
+/usr/bin/ld: CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o: in function `testTrajetory(Eigen::Matrix<double, 3, 1, 0, 3, 1>&, Eigen::Matrix<double, 3, 1, 0, 3, 1>&)':
+puma560_demo.cpp:(.text+0x1b6a): undefined reference to `generateCartesianLineTrajectory(Eigen::Matrix<double, 3, 1, 0, 3, 1> const&, Eigen::Matrix<double, 3, 1, 0, 3, 1> const&, double, double, TimeScalingType)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:145: puma560_demo] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/puma560_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

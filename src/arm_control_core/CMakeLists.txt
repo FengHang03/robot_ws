@@ -24,6 +24,7 @@ add_executable(puma560_demo
   src/robot_model/robot_model.cpp
   src/robot_model/dh_transform.cpp
   src/robot_model/ik_solver.cpp
+  src/robot_model/trajectory_generator.cpp
 )
 
 target_include_directories(puma560_demo PRIVATE
