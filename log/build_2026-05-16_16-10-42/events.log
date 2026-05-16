@@ -1,0 +1,96 @@
+[0.000000] (-) TimerEvent: {}
+[0.000381] (arm_control_core) JobQueued: {'identifier': 'arm_control_core', 'dependencies': OrderedDict()}
+[0.000753] (arm_control_core) JobStarted: {'identifier': 'arm_control_core'}
+[0.006382] (arm_control_core) JobProgress: {'identifier': 'arm_control_core', 'progress': 'cmake'}
+[0.006791] (arm_control_core) JobProgress: {'identifier': 'arm_control_core', 'progress': 'build'}
+[0.007703] (arm_control_core) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fh1997/robot_ws/build/arm_control_core', '--', '-j16', '-l16'], 'cwd': '/home/fh1997/robot_ws/build/arm_control_core', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fh1997'), ('GIT_ASKPASS', '/home/fh1997/.vscode-server/bin/0958016b2af9f09bb4257e0df4a95e2f90590f9f/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/fh1997'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.120.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-4e79cd2b-4249-4481-b775-54776ed68667.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/fh1997/.vscode-server/bin/0958016b2af9f09bb4257e0df4a95e2f90590f9f/extensions/git/dist/askpass-main.js'), ('PS1', '\\[\x1b]633;A\x07\\]\\[\x1b]633;A\x07\\]\\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$ \\[\x1b]633;B\x07\\]\\[\x1b]633;B\x07\\]'), ('VSCODE_GIT_ASKPASS_NODE', '/home/fh1997/.vscode-server/bin/0958016b2af9f09bb4257e0df4a95e2f90590f9f/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/fh1997/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/fh1997/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'fh1997'), ('NAME', 'UAVStation'), ('WSL_INTEROP', '/run/WSL/335_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/fh1997/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/fh1997/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/fh1997/.vscode-server/bin/0958016b2af9f09bb4257e0df4a95e2f90590f9f/bin/remote-cli:/opt/ros/humble/bin:/home/fh1997/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/Program Files/IDE/Microsoft VS Code:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/dotnet/:/mnt/d/Program Files/Git/cmd:/mnt/d/Program Files/ScienceNet/Xshell8/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/d/Program Files/MATLAB/R2025a/runtime/win64:/mnt/d/Program Files/MATLAB/R2025a/bin:/mnt/d/Program Files/cursor/resources/app/bin:/mnt/d/Program Files/mingw64/bin:/mnt/c/Users/冯航/.cargo/bin:/mnt/d/Program Files/SoftWare/Python/Scripts/:/mnt/d/Program Files/SoftWare/Python/:/mnt/c/Users/冯航/AppData/Local/Microsoft/WindowsApps:/mnt/d/Program Files/IDE/Microsoft VS Code/bin:/mnt/d/AI Program/Ollama:/mnt/d/Program Files/cursor/resources/app/bin:/mnt/d/Program Files/mingw64/bin:/snap/bin:/home/fh1997/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/fh1997/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-fe32c592ba64209f.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/fh1997/.vscode-server/data/User/workspaceStorage/95ce372ff7945aaf20ce78a017b6eb72/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9889c4af59.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/fh1997/robot_ws/install/arm_control_core:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/fh1997/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/fh1997/robot_ws/build/arm_control_core'), ('CONDA_EXE', '/home/fh1997/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/fh1997/robot_ws/install/arm_control_core:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[0.033159] (arm_control_core) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target puma560_demo\x1b[0m\n'}
+[0.041594] (arm_control_core) StdoutLine: {'line': b'[ 25%] Built target motion_controller_node\n'}
+[0.043873] (arm_control_core) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o\x1b[0m\n'}
+[0.099681] (-) TimerEvent: {}
+[0.199958] (-) TimerEvent: {}
+[0.300243] (-) TimerEvent: {}
+[0.400682] (-) TimerEvent: {}
+[0.500996] (-) TimerEvent: {}
+[0.601301] (-) TimerEvent: {}
+[0.701586] (-) TimerEvent: {}
+[0.801941] (-) TimerEvent: {}
+[0.902446] (-) TimerEvent: {}
+[1.002793] (-) TimerEvent: {}
+[1.104378] (-) TimerEvent: {}
+[1.204816] (-) TimerEvent: {}
+[1.305165] (-) TimerEvent: {}
+[1.405520] (-) TimerEvent: {}
+[1.505862] (-) TimerEvent: {}
+[1.606249] (-) TimerEvent: {}
+[1.706566] (-) TimerEvent: {}
+[1.809307] (-) TimerEvent: {}
+[1.909801] (-) TimerEvent: {}
+[2.010141] (-) TimerEvent: {}
+[2.113019] (-) TimerEvent: {}
+[2.213366] (-) TimerEvent: {}
+[2.313778] (-) TimerEvent: {}
+[2.414096] (-) TimerEvent: {}
+[2.514463] (-) TimerEvent: {}
+[2.614793] (-) TimerEvent: {}
+[2.715114] (-) TimerEvent: {}
+[2.815465] (-) TimerEvent: {}
+[2.916007] (-) TimerEvent: {}
+[3.016372] (-) TimerEvent: {}
+[3.117878] (-) TimerEvent: {}
+[3.218225] (-) TimerEvent: {}
+[3.320224] (-) TimerEvent: {}
+[3.420576] (-) TimerEvent: {}
+[3.520905] (-) TimerEvent: {}
+[3.621312] (-) TimerEvent: {}
+[3.721670] (-) TimerEvent: {}
+[3.822093] (-) TimerEvent: {}
+[3.922435] (-) TimerEvent: {}
+[4.022761] (-) TimerEvent: {}
+[4.123075] (-) TimerEvent: {}
+[4.223424] (-) TimerEvent: {}
+[4.323888] (-) TimerEvent: {}
+[4.424217] (-) TimerEvent: {}
+[4.524547] (-) TimerEvent: {}
+[4.624906] (-) TimerEvent: {}
+[4.725992] (-) TimerEvent: {}
+[4.826364] (-) TimerEvent: {}
+[4.926751] (-) TimerEvent: {}
+[5.027325] (-) TimerEvent: {}
+[5.127730] (-) TimerEvent: {}
+[5.228059] (-) TimerEvent: {}
+[5.328367] (-) TimerEvent: {}
+[5.429094] (-) TimerEvent: {}
+[5.529448] (-) TimerEvent: {}
+[5.610278] (arm_control_core) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX executable puma560_demo\x1b[0m\n'}
+[5.629566] (-) TimerEvent: {}
+[5.729868] (-) TimerEvent: {}
+[5.830147] (-) TimerEvent: {}
+[5.930502] (-) TimerEvent: {}
+[6.031146] (-) TimerEvent: {}
+[6.094918] (arm_control_core) StdoutLine: {'line': b'[100%] Built target puma560_demo\n'}
+[6.101298] (arm_control_core) CommandEnded: {'returncode': 0}
+[6.102125] (arm_control_core) JobProgress: {'identifier': 'arm_control_core', 'progress': 'install'}
+[6.108296] (arm_control_core) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/fh1997/robot_ws/build/arm_control_core'], 'cwd': '/home/fh1997/robot_ws/build/arm_control_core', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'fh1997'), ('GIT_ASKPASS', '/home/fh1997/.vscode-server/bin/0958016b2af9f09bb4257e0df4a95e2f90590f9f/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/fh1997'), ('CONDA_SHLVL', '0'), ('TERM_PROGRAM_VERSION', '1.120.0'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-4e79cd2b-4249-4481-b775-54776ed68667.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/fh1997/.vscode-server/bin/0958016b2af9f09bb4257e0df4a95e2f90590f9f/extensions/git/dist/askpass-main.js'), ('PS1', '\\[\x1b]633;A\x07\\]\\[\x1b]633;A\x07\\]\\[\\e]0;\\u@\\h: \\w\\a\\]${debian_chroot:+($debian_chroot)}\\[\\033[01;32m\\]\\u@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$ \\[\x1b]633;B\x07\\]\\[\x1b]633;B\x07\\]'), ('VSCODE_GIT_ASKPASS_NODE', '/home/fh1997/.vscode-server/bin/0958016b2af9f09bb4257e0df4a95e2f90590f9f/node'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('BUNDLED_DEBUGPY_PATH', '/home/fh1997/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/fh1997/robot_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'fh1997'), ('NAME', 'UAVStation'), ('WSL_INTEROP', '/run/WSL/335_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/fh1997/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/fh1997/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/fh1997/.vscode-server/bin/0958016b2af9f09bb4257e0df4a95e2f90590f9f/bin/remote-cli:/opt/ros/humble/bin:/home/fh1997/miniconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/d/Program Files/IDE/Microsoft VS Code:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files/dotnet/:/mnt/d/Program Files/Git/cmd:/mnt/d/Program Files/ScienceNet/Xshell8/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/d/Program Files/MATLAB/R2025a/runtime/win64:/mnt/d/Program Files/MATLAB/R2025a/bin:/mnt/d/Program Files/cursor/resources/app/bin:/mnt/d/Program Files/mingw64/bin:/mnt/c/Users/冯航/.cargo/bin:/mnt/d/Program Files/SoftWare/Python/Scripts/:/mnt/d/Program Files/SoftWare/Python/:/mnt/c/Users/冯航/AppData/Local/Microsoft/WindowsApps:/mnt/d/Program Files/IDE/Microsoft VS Code/bin:/mnt/d/AI Program/Ollama:/mnt/d/Program Files/cursor/resources/app/bin:/mnt/d/Program Files/mingw64/bin:/snap/bin:/home/fh1997/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/fh1997/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-fe32c592ba64209f.txt'), ('LANG', 'en_US.UTF-8'), ('PYTHONSTARTUP', '/home/fh1997/.vscode-server/data/User/workspaceStorage/95ce372ff7945aaf20ce78a017b6eb72/ms-python.python/pythonrc.py'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-9889c4af59.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/fh1997/robot_ws/install/arm_control_core:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/fh1997/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/fh1997/robot_ws/build/arm_control_core'), ('CONDA_EXE', '/home/fh1997/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/fh1997/robot_ws/install/arm_control_core:/opt/ros/humble'), ('WSLENV', 'VSCODE_WSL_EXT_LOCATION/up')]), 'shell': False}
+[6.115137] (arm_control_core) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.115377] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/motion_controller_node\n'}
+[6.115503] (arm_control_core) StdoutLine: {'line': b'-- Installing: /home/fh1997/robot_ws/install/arm_control_core/lib/arm_control_core/puma560_demo\n'}
+[6.117845] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/package_run_dependencies/arm_control_core\n'}
+[6.120016] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/parent_prefix_path/arm_control_core\n'}
+[6.120643] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.sh\n'}
+[6.120721] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/ament_prefix_path.dsv\n'}
+[6.120755] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/path.sh\n'}
+[6.120786] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/environment/path.dsv\n'}
+[6.120816] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.bash\n'}
+[6.120845] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.sh\n'}
+[6.120874] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.zsh\n'}
+[6.120902] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/local_setup.dsv\n'}
+[6.120930] (arm_control_core) StdoutLine: {'line': b'-- Installing: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.dsv\n'}
+[6.120958] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/ament_index/resource_index/packages/arm_control_core\n'}
+[6.120987] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig.cmake\n'}
+[6.121014] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/cmake/arm_control_coreConfig-version.cmake\n'}
+[6.121042] (arm_control_core) StdoutLine: {'line': b'-- Up-to-date: /home/fh1997/robot_ws/install/arm_control_core/share/arm_control_core/package.xml\n'}
+[6.121718] (arm_control_core) CommandEnded: {'returncode': 0}
+[6.131407] (-) TimerEvent: {}
+[6.133668] (arm_control_core) JobEnded: {'identifier': 'arm_control_core', 'rc': 0}
+[6.134532] (-) EventReactorShutdown: {}

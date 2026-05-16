@@ -42,7 +42,7 @@ Therefore, a practical IK solver should not only converge when the target is rea
 
 ---
 
-## Damped Least Squares
+### Damped Least Squares
 
 Damped Least Squares solves:
 
@@ -93,7 +93,7 @@ It controls the trade-off between error reduction and numerical stability.
 
 ---
 
-## dq Clamp
+### dq Clamp
 
 `dq clamp` limits the maximum joint update per iteration.
 
@@ -144,7 +144,7 @@ potentially unsafe for real robot execution
 
 ---
 
-## Condition Number
+### Condition Number
 
 The condition number is:
 

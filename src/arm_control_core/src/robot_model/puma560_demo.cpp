@@ -20,8 +20,7 @@ bool solvePositionIK(
     int max_iterations = 240,
     double tolerance = 1e-4
     // double step_size = 0.5
-) 
-{
+) {
     for (int iter = 0; iter < max_iterations; ++iter) {
         const Eigen::Vector3d current_position = 
             robot.endEffectorPosition(q);
@@ -340,16 +339,6 @@ void exportTrajectoryToCSV(
               << filename <<"\n"; 
 }
 
-void plotTrajetory(std::vector<TrajectoryPoint>& trajectory) {
-    const double s_dot_tau =
-        computeTimeScalingDerivative(tau, scaling_type);
-
-    const double s_dot_time =
-        s_dot_tau / duration;
-
-    const Eigen::Vector3d velocity =
-        s_dot_time * displacement;
-}
 
 void testTrajetory(
                     Eigen::Vector3d& start_position,
@@ -381,6 +370,176 @@ void testTrajetory(
               << trajectory.back().position
               << "\n\n";
 
+}
+
+struct TrackingPoint
+{
+    double time;
+
+    Eigen::Vector3d desired_position;
+    Eigen::Vector3d actual_position;
+
+    double tracking_error;
+
+    std::vector<double> q_solution;
+
+    bool ik_success;
+    int ik_iterations;
+};
+
+void exportTrackingResultToCSV(
+    const std::vector<TrackingPoint>& results,
+    const std::string& filename
+) {
+    std::ofstream file(filename);
+
+    file << "time,"
+         << "desired_x,desired_y,desired_z,"
+         << "actual_x,actual_y,actual_z,"
+         << "tracking_error,"
+         << "ik_success,ik_iterations,"
+         << "q1,q2,q3,q4,q5,q6\n";
+
+    for (const auto& point : results)
+    {
+        file << point.time << ","
+             << point.desired_position.x() << ","
+             << point.desired_position.y() << ","
+             << point.desired_position.z() << ","
+             << point.actual_position.x() << ","
+             << point.actual_position.y() << ","
+             << point.actual_position.z() << ","
+             << point.tracking_error << ","
+             << point.ik_success << ","
+             << point.ik_iterations;
+
+        for (double q : point.q_solution)
+        {
+            file << "," << q;
+        }
+
+        file << "\n";
+    }
+
+    file.close();
+
+    std::cout << "Tracking result saved to "
+              << filename <<"\n"; 
+}
+
+std::vector<TrackingPoint> trackCartesiantTrajectory(
+    const RobotModel& robot,
+    const std::vector<TrajectoryPoint>& trajectory,
+    const std::vector<double>& q_initial,
+    const IKOptions& options
+) {
+    std::vector<TrackingPoint> results;
+    results.reserve(trajectory.size());
+
+    std::vector<double> q_current = q_initial;
+
+    double max_tracking_error = 0.0;
+    double sum_tracking_error = 0.0;
+
+    for (const auto& waypoint: trajectory) {
+        IKResult ik_result = 
+            solvePositionIK(
+                robot,
+                q_current,
+                waypoint.position,
+                options
+            );
+
+        if (ik_result.success) {
+            q_current = ik_result.q_solution;
+        } else {
+            std::cout << "[Warning] IK failed at time "
+                      << waypoint.time
+                      << ", final_error = "
+                      << ik_result.final_error
+                      << "\n";
+
+            // Even if IK fails, use the best solution returned.
+            q_current = ik_result.q_solution;
+        }
+
+        const Eigen::Vector3d actual_position = 
+            robot.endEffectorPosition(q_current);
+
+        const double tracking_error = 
+            (waypoint.position - actual_position).norm();
+
+        max_tracking_error = 
+            std::max(max_tracking_error, tracking_error);
+
+        results.push_back(
+            {
+                waypoint.time,
+                waypoint.position,
+                actual_position,
+                tracking_error,
+                q_current,
+                ik_result.success,
+                ik_result.iterations
+            }
+        );
+    }
+
+    const double mean_tracking_error = 
+        sum_tracking_error / static_cast<double>(results.size());
+
+    std::cout << "Trajectory tracking finished.\n";
+    std::cout << "Total points: " << results.size() << "\n";
+    std::cout << "Mean tracking error: " << mean_tracking_error << "\n";
+    std::cout << "Max tracking error: " << max_tracking_error << "\n";
+
+    return results;
+}
+
+void testTrackCartesiantTrajectory(
+    RobotModel& puma,
+    std::vector<double>& q_initial,
+    Eigen::Vector3d& start_position,
+    Eigen::Vector3d& target_position
+) {
+    const double duration = 5.0;
+    const double dt = 0.05;
+
+    auto trajectory = 
+        generateCartesianLineTrajectory(
+            start_position,
+            target_position,
+            duration,
+            dt,
+            TimeScalingType::Quintic
+        );
+
+    exportTrajectoryToCSV(
+        trajectory,
+        "trajectory_points.csv"
+    );
+
+    IKOptions options;
+    options.max_iterations = 50;
+    options.tolerance = 1e-4;
+    options.step_size = 0.5;
+    options.lambda = 0.01;
+    options.max_delta_q = 0.05;
+    options.use_damped_least_squares = true;
+    options.verbose = false;
+
+    auto tracking_results = 
+        trackCartesiantTrajectory(
+            puma,
+            trajectory,
+            q_initial,
+            options
+        );
+
+    exportTrackingResultToCSV(
+        tracking_results,
+        "tracking_result.csv"
+    );
 }
 
 int main()
@@ -435,7 +594,9 @@ int main()
                     << target_position << "\n\n";
 
             // test_numericalIK(puma, q_initial, start_position, target_position);
-            testTrajetory(start_position, target_position);
+            // testTrajetory(start_position, target_position);
+            testTrackCartesiantTrajectory(puma, q_initial, start_position, target_position);
+
             // auto q = sampler.sample();
             // std::vector<double> q_vector(q.begin(), q.end());
 
