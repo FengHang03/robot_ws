@@ -35,8 +35,34 @@ struct IKOptions
     bool use_joint_limits = false;
     bool verbose = true;
 
+    double orientation_tolerance = 1e-3;
+    double orientation_weight = 0.5;
+
     std::vector<JointLimit> joint_limits;
 };
+
+struct PoseIKResult {
+    bool success;
+    int iterations;
+    double final_position_error;
+    double final_orientation_error;
+    std::vector<double> q_solution;
+    double max_dq_norm;
+    double min_condition;
+    double max_condition;
+};
+
+Eigen::Vector3d computeOrientationError(
+    const Eigen::Matrix3d& R_current,
+    const Eigen::Matrix3d& R_target
+);
+
+PoseIKResult solvePoseIK(
+    const RobotModel& robot,
+    const std::vector<double>& q_initial,
+    const Eigen::Matrix4d& target_pose,
+    const IKOptions& options
+);
 
 Eigen::MatrixXd pseudoInverse(
     const Eigen::MatrixXd& J,

@@ -542,6 +542,51 @@ void testTrackCartesiantTrajectory(
     );
 }
 
+void testSolvePoseIK(
+    RobotModel& robot,
+    const std::vector<double>& q_initial
+) {
+    const double lambda = 0.01;
+    const double max_delta_qs = 0.05;
+
+    IKOptions options;
+    options.lambda = lambda;
+    options.max_delta_q = max_delta_qs;
+
+    Eigen::Matrix4d start_pose = 
+        robot.forwardKinematics(q_initial);
+
+    Eigen::Matrix4d target_pose = 
+        start_pose;
+
+    target_pose.block<3,1>(0,3) +=
+        Eigen::Vector3d(0.05, -0.03, 0.04);
+
+    Eigen::Matrix3d R_delta =
+        Eigen::AngleAxisd(
+            5.0 * M_PI / 180.0,
+            Eigen::Vector3d::UnitZ()
+        ).toRotationMatrix();
+
+    target_pose.block<3,3>(0,0) =
+        R_delta * start_pose.block<3,3>(0,0);
+
+    std::cout << "Target position:\n"
+              << target_pose << "\n";
+
+    PoseIKResult result = solvePoseIK(robot, q_initial, target_pose, options);
+
+    std::cout << "lambda: " << lambda
+        << " success: " << std::boolalpha << result.success
+        << " iterations: " << result.iterations
+        << " final_position_error: " << result.final_position_error
+        << " final_orientation_error: " << result.final_orientation_error
+        << " max dq norm: " << result.max_dq_norm
+        << " condition number range: " << result.min_condition
+        << " - " << result.max_condition
+        << "\n";
+}
+
 int main()
 {
     RobotModel puma = createPuma560();
@@ -574,10 +619,10 @@ int main()
             std::vector<double> q_initial =
             {
                 0.0,
+                -M_PI / 6.0,
+                M_PI / 4.0,
                 0.0,
-                0.0,
-                0.0,
-                0.0,
+                M_PI / 6.0,
                 0.0
             };
 
@@ -587,16 +632,16 @@ int main()
             std::cout << "Start position:\n"
                     << start_position << "\n\n";
 
-            Eigen::Vector3d target_position =
-                start_position + Eigen::Vector3d(0.2, -0.15, 0.15);
+            // Eigen::Vector3d target_position =
+            //     start_position + Eigen::Vector3d(0.05, -0.03, 0.04);
 
-            std::cout << "Target position:\n"
-                    << target_position << "\n\n";
+            // std::cout << "Target position:\n"
+            //         << target_position << "\n\n";
 
             // test_numericalIK(puma, q_initial, start_position, target_position);
             // testTrajetory(start_position, target_position);
-            testTrackCartesiantTrajectory(puma, q_initial, start_position, target_position);
-
+            // testTrackCartesiantTrajectory(puma, q_initial, start_position, target_position);
+            testSolvePoseIK(puma, q_initial);
             // auto q = sampler.sample();
             // std::vector<double> q_vector(q.begin(), q.end());
 

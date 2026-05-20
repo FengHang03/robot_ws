@@ -261,3 +261,145 @@ IKResult solvePositionIK(
         max_cond
     };
 }
+
+Eigen::Vector3d computeOrientationError(
+    const Eigen::Matrix3d& R_current,
+    const Eigen::Matrix3d& R_target
+) {
+    const Eigen::Matrix3d R_error = R_target * R_current.transpose();
+    const Eigen::AngleAxisd aa(R_error);
+    const double angle = aa.angle();
+
+    if (std::abs(angle) < 1e-12) {
+        return Eigen::Vector3d::Zero();
+    }
+    return angle * aa.axis();
+}
+
+PoseIKResult solvePoseIK(
+    const RobotModel& robot,
+    const std::vector<double>& q_initial,
+    const Eigen::Matrix4d& target_pose,
+    const IKOptions& options
+) {
+    // 1. check q_initial.size()
+    if (q_initial.size() != robot.dof())
+    {
+        throw std::runtime_error(
+            "solvePoseIK failed: q_initial size does not match robot DOF");
+    }
+
+    // 2. extract target_position and target_rotation
+    Eigen::Vector3d target_position =
+        target_pose.block<3,1>(0,3);
+
+    Eigen::Matrix3d target_rotation =
+        target_pose.block<3,3>(0,0);
+
+    // 3. assignment the q
+    std::vector<double> q = q_initial;
+
+    // 4. initlization
+    double max_dq_norm = 0;
+    double min_condition = std::numeric_limits<double>::max();;
+    double max_condition = 0;
+    bool cond_computed = false;
+
+    // 5. calculation
+    for (int iter = 0; iter < options.max_iterations; ++iter) {
+        Eigen::Matrix4d current_pose = robot.forwardKinematics(q);
+
+        Eigen::Vector3d current_position = 
+            current_pose.block<3, 1>(0, 3);
+        Eigen::Matrix3d current_orientation = 
+            current_pose.block<3, 3>(0, 0);
+
+        Eigen::Vector3d position_error = target_position - current_position;
+        Eigen::Vector3d orientation_error = computeOrientationError(current_orientation, target_rotation);
+
+        Eigen::VectorXd error(6);
+        error.head<3>() = position_error;
+        error.tail<3>() = options.orientation_weight * orientation_error;
+
+        double position_error_norm = position_error.norm();
+        double orientation_error_norm = orientation_error.norm();
+
+        if (position_error_norm < options.tolerance && 
+            orientation_error_norm < options.orientation_tolerance) {
+            if (!cond_computed) {
+                min_condition = max_condition = std::numeric_limits<double>::quiet_NaN();
+            }
+            return {
+                true,
+                iter,
+                position_error.norm(),
+                orientation_error.norm(),
+                q,
+                max_dq_norm,
+                min_condition,
+                max_condition
+            };
+        }
+
+        const Eigen::MatrixXd J = robot.geometricJacobian(q);
+
+        Eigen::VectorXd dq;
+        if (options.use_damped_least_squares) {
+            dq = dampedLeastSquares(J, error, options.lambda);
+        } else {
+            dq = pseudoInverse(J, options.tolerance) * error;
+        }
+
+        dq = options.step_size * dq;
+
+        clampVector(dq, options.max_delta_q);
+
+        max_dq_norm = std::max(dq.norm(), max_dq_norm);
+
+        const double condition_number = 
+                computeConditionNumber(J);
+
+        cond_computed = true;
+        
+        min_condition = std::min(min_condition, condition_number);
+        max_condition = std::max(max_condition, condition_number);
+
+        if (options.verbose) {
+
+            std::cout << "iter " << iter
+                      << " position error: " << position_error_norm
+                      << " orientation error: " << orientation_error_norm
+                      << " dq_norm: " << dq.norm()
+                      << " condition: " << condition_number
+                      << "\n";
+        }
+
+        for (std::size_t i = 0; i < q.size(); ++i) {
+            q[i] += dq(static_cast<int>(i));
+        }
+
+        if (options.use_joint_limits) {
+            clampJointLimits(q, options.joint_limits);
+        }
+    }
+
+    Eigen::Matrix4d final_pose = robot.forwardKinematics(q);
+    Eigen::Vector3d final_position =
+        final_pose.block<3,1>(0,3);
+    Eigen::Matrix3d final_rotation = 
+        final_pose.block<3,3>(0,0);
+
+    double final_position_error = (target_position - final_position).norm();
+    double final_rotation_error = computeOrientationError(final_rotation, target_rotation).norm();
+
+    return {
+        false,
+        options.max_iterations,
+        final_position_error,
+        final_rotation_error,
+        q,
+        max_dq_norm,
+        min_condition,
+        max_condition
+    };
+}

@@ -1,0 +1,19 @@
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:548:1:[m[K [01;31m[Kerror: [m[Kexpected identifier before ‘[01m[K)[m[K’ token
+  548 | [01;31m[K)[m[K {
+      | [01;31m[K^[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:[m[K In function ‘[01m[Kint main()[m[K’:
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:631:46:[m[K [01;31m[Kerror: [m[K‘[01m[Kstatr_pose[m[K’ was not declared in this scope; did you mean ‘[01m[Kstart_pose[m[K’?
+  631 |             testSolvePoseIK(puma, q_initial, [01;31m[Kstatr_pose[m[K, target_pose);
+      |                                              [01;31m[K^~~~~~~~~~[m[K
+      |                                              [32m[Kstart_pose[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:631:58:[m[K [01;31m[Kerror: [m[K‘[01m[Ktarget_pose[m[K’ was not declared in this scope; did you mean ‘[01m[Kstart_pose[m[K’?
+  631 |             testSolvePoseIK(puma, q_initial, statr_pose, [01;31m[Ktarget_pose[m[K);
+      |                                                          [01;31m[K^~~~~~~~~~~[m[K
+      |                                                          [32m[Kstart_pose[m[K
+[01m[K/home/fh1997/robot_ws/src/arm_control_core/src/robot_model/puma560_demo.cpp:626:29:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kstart_pose[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  626 |             Eigen::Matrix4d [01;35m[Kstart_pose[m[K =
+      |                             [01;35m[K^~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/puma560_demo.dir/build.make:76: CMakeFiles/puma560_demo.dir/src/robot_model/puma560_demo.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/puma560_demo.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
